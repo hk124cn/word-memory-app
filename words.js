@@ -1,4 +1,4 @@
-// 英语词库（843词）
+// 英语词库（848词）
 var EMBEDDED_EN = [
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
   {"word": "concise", "phonetic": "/kənˈsaɪs/", "meaning": "简明的、简洁的", "example": "Please keep your report concise and to the point.", "example_cn": "请让你的报告简洁明了、切中要点。", "tip": "con（完全）+ cise（切）= 把多余的都切掉 = 简洁", "date_added": "2026-06-06", "lang": "en"},
@@ -842,7 +842,12 @@ var EMBEDDED_EN = [
 {"word": "ballpark", "phonetic": "/ˈbɔːlpɑːrk/", "meaning": "大致范围、粗略估算", "example": "Can you give me a ballpark figure for the project cost?", "example_cn": "你能给我一个项目成本的大致数字吗？", "tip": "ball（球）+ park（球场）= 球场那么大个范围，不是精确值。经典搭配 ballpark figure = 粗略估算", "date_added": "2026-11-28", "lang": "en"},
 {"word": "restock", "phonetic": "/ˌriːˈstɑːk/", "meaning": "补货、重新进货", "example": "We need to restock the fridge before the weekend.", "example_cn": "周末前我们得给冰箱补货。", "tip": "re（再）+ stock（库存）= 再补充库存。超市、家里补货都能用", "date_added": "2026-11-28", "lang": "en"},
 {"word": "mildew", "phonetic": "/ˈmɪlduː/", "meaning": "霉斑、霉（潮湿处的真菌）", "example": "There's mildew growing in the corner of the bathroom.", "example_cn": "浴室角落长霉斑了。", "tip": "发音像'米尔-杜'；浴室、墙角潮湿长霉就是它。形容词 mildewy = 发霉的", "date_added": "2026-11-28", "lang": "en"},
-{"word": "offline", "phonetic": "/ˌɔːfˈlaɪn/", "meaning": "离线的、线下的；断网", "example": "Let's take this discussion offline and continue after the meeting.", "example_cn": "这个讨论我们会后单独再聊。", "tip": "off（离开）+ line（线）= 离线。职场习语 take it offline = 会后私下聊，不当着所有人说", "date_added": "2026-11-28", "lang": "en"}
+{"word": "offline", "phonetic": "/ˌɔːfˈlaɪn/", "meaning": "离线的、线下的；断网", "example": "Let's take this discussion offline and continue after the meeting.", "example_cn": "这个讨论我们会后单独再聊。", "tip": "off（离开）+ line（线）= 离线。职场习语 take it offline = 会后私下聊，不当着所有人说", "date_added": "2026-11-28", "lang": "en"},
+{"word": "counteroffer", "phonetic": "/ˈkaʊntərˌɔːfər/", "meaning": "还价、反提议（对报价的回应报价）", "example": "They rejected our offer and made a counteroffer 10% lower.", "example_cn": "他们拒绝了我们的报价，还了个低 10% 的价。", "tip": "counter（反）+ offer（报价）= 把报价反回去 = 还价。谈薪、买房砍价都用得上", "date_added": "2026-11-29", "lang": "en"},
+{"word": "downsizing", "phonetic": "/ˈdaʊnsaɪzɪŋ/", "meaning": "缩编、裁员（公司缩减规模）", "example": "The company is downsizing, so several positions will be cut.", "example_cn": "公司正在缩编，所以有几个岗位会被裁掉。", "tip": "down（向下）+ sizing（规模）= 缩小规模 = 裁员。公司很少说 fire，爱用委婉的 downsize", "date_added": "2026-11-29", "lang": "en"},
+{"word": "declutter", "phonetic": "/ˌdiːˈklʌtər/", "meaning": "清理杂物、断舍离", "example": "I spent the weekend decluttering my closet and donating old clothes.", "example_cn": "我花了一个周末清理衣柜，把旧衣服捐了。", "tip": "de（去除）+ clutter（杂物，词库已收录）= 去掉杂物 = 断舍离。整理收纳类文章高频词", "date_added": "2026-11-29", "lang": "en"},
+{"word": "toll", "phonetic": "/toʊl/", "meaning": "通行费；代价、损害", "example": "The long commute has taken a toll on his health.", "example_cn": "漫长的通勤对他的健康造成了损害。", "tip": "两个常见义：收费站的「通行费」；习语 take a toll on = 对…造成代价/损害，职场健康话题爱用", "date_added": "2026-11-29", "lang": "en"},
+{"word": "drafty", "phonetic": "/ˈdræfti/", "meaning": "有穿堂风的、漏风的", "example": "This old apartment is so drafty in winter that I need a heater.", "example_cn": "这套老公寓冬天漏风厉害，我得开暖气。", "tip": "draft（气流）+ y = 漏风的。注意别和 draft（草稿/草案）搞混，加 y 就变天气形容词", "date_added": "2026-11-29", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
