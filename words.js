@@ -1,4 +1,4 @@
-// 英语词库（848词）
+// 英语词库（853词）
 var EMBEDDED_EN = [
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
   {"word": "concise", "phonetic": "/kənˈsaɪs/", "meaning": "简明的、简洁的", "example": "Please keep your report concise and to the point.", "example_cn": "请让你的报告简洁明了、切中要点。", "tip": "con（完全）+ cise（切）= 把多余的都切掉 = 简洁", "date_added": "2026-06-06", "lang": "en"},
@@ -847,7 +847,12 @@ var EMBEDDED_EN = [
 {"word": "downsizing", "phonetic": "/ˈdaʊnsaɪzɪŋ/", "meaning": "缩编、裁员（公司缩减规模）", "example": "The company is downsizing, so several positions will be cut.", "example_cn": "公司正在缩编，所以有几个岗位会被裁掉。", "tip": "down（向下）+ sizing（规模）= 缩小规模 = 裁员。公司很少说 fire，爱用委婉的 downsize", "date_added": "2026-11-29", "lang": "en"},
 {"word": "declutter", "phonetic": "/ˌdiːˈklʌtər/", "meaning": "清理杂物、断舍离", "example": "I spent the weekend decluttering my closet and donating old clothes.", "example_cn": "我花了一个周末清理衣柜，把旧衣服捐了。", "tip": "de（去除）+ clutter（杂物，词库已收录）= 去掉杂物 = 断舍离。整理收纳类文章高频词", "date_added": "2026-11-29", "lang": "en"},
 {"word": "toll", "phonetic": "/toʊl/", "meaning": "通行费；代价、损害", "example": "The long commute has taken a toll on his health.", "example_cn": "漫长的通勤对他的健康造成了损害。", "tip": "两个常见义：收费站的「通行费」；习语 take a toll on = 对…造成代价/损害，职场健康话题爱用", "date_added": "2026-11-29", "lang": "en"},
-{"word": "drafty", "phonetic": "/ˈdræfti/", "meaning": "有穿堂风的、漏风的", "example": "This old apartment is so drafty in winter that I need a heater.", "example_cn": "这套老公寓冬天漏风厉害，我得开暖气。", "tip": "draft（气流）+ y = 漏风的。注意别和 draft（草稿/草案）搞混，加 y 就变天气形容词", "date_added": "2026-11-29", "lang": "en"}
+{"word": "drafty", "phonetic": "/ˈdræfti/", "meaning": "有穿堂风的、漏风的", "example": "This old apartment is so drafty in winter that I need a heater.", "example_cn": "这套老公寓冬天漏风厉害，我得开暖气。", "tip": "draft（气流）+ y = 漏风的。注意别和 draft（草稿/草案）搞混，加 y 就变天气形容词", "date_added": "2026-11-29", "lang": "en"},
+{"word": "pitch", "phonetic": "/pɪtʃ/", "meaning": "投掷；音高；推销、提案（职场高频）", "example": "She pitched her idea to the investors, but they were not convinced.", "example_cn": "她向投资人推销自己的想法，但他们没被说服。", "tip": "一词多义：球场「投球」、音乐「音高」、职场「pitch an idea = 提案/推销」；sales pitch 就是销售说辞", "date_added": "2026-11-30", "lang": "en"},
+{"word": "brittle", "phonetic": "/ˈbrɪtl/", "meaning": "易碎的、脆的；脆弱的（信心/关系/市场）", "example": "Old bones are brittle, and so is his confidence after the failure.", "example_cn": "老年人的骨头很脆，他失败后的信心也一样脆弱。", "tip": "比 fragile 更强调「一碰就碎」：既说玻璃饼干，也说 brittle confidence（脆弱的信心）、brittle relationship", "date_added": "2026-11-30", "lang": "en"},
+{"word": "crisp", "phonetic": "/krɪsp/", "meaning": "脆的；清晰利落的；（天气）干冷晴朗的", "example": "Give me a crisp answer — I don't need the long version.", "example_cn": "给我一个干脆利落的回答，我不需要长篇大论。", "tip": "薯片英式叫 crisps；职场夸人 crisp = 简洁有力，a crisp analysis / keep it crisp 都常用", "date_added": "2026-11-30", "lang": "en"},
+{"word": "tidy", "phonetic": "/ˈtaɪdi/", "meaning": "整洁的；收拾整理；相当可观的（a tidy sum）", "example": "After the project wrapped up, the team took home a tidy bonus.", "example_cn": "项目结束后，团队拿到了一笔可观的奖金。", "tip": "tidy up = 收拾；a tidy sum/profit = 一笔不小的钱——从「整齐」引申为「像样、可观」", "date_added": "2026-11-30", "lang": "en"},
+{"word": "spoiled", "phonetic": "/spɔɪld/", "meaning": "宠坏的；（食物）变质的；被破坏的", "example": "The kids were spoiled rotten, and the rain spoiled our picnic.", "example_cn": "孩子们被宠坏了，而雨又毁了我们的野餐。", "tip": "spoil 三义：宠坏（spoiled kid）、变质（milk went spoiled）、破坏（spoil the mood）；spoiled for choice = 挑花眼", "date_added": "2026-11-30", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
