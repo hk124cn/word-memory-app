@@ -1,4 +1,4 @@
-// 英语词库（853词）
+// 英语词库（858词）
 var EMBEDDED_EN = [
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
   {"word": "concise", "phonetic": "/kənˈsaɪs/", "meaning": "简明的、简洁的", "example": "Please keep your report concise and to the point.", "example_cn": "请让你的报告简洁明了、切中要点。", "tip": "con（完全）+ cise（切）= 把多余的都切掉 = 简洁", "date_added": "2026-06-06", "lang": "en"},
@@ -852,7 +852,12 @@ var EMBEDDED_EN = [
 {"word": "brittle", "phonetic": "/ˈbrɪtl/", "meaning": "易碎的、脆的；脆弱的（信心/关系/市场）", "example": "Old bones are brittle, and so is his confidence after the failure.", "example_cn": "老年人的骨头很脆，他失败后的信心也一样脆弱。", "tip": "比 fragile 更强调「一碰就碎」：既说玻璃饼干，也说 brittle confidence（脆弱的信心）、brittle relationship", "date_added": "2026-11-30", "lang": "en"},
 {"word": "crisp", "phonetic": "/krɪsp/", "meaning": "脆的；清晰利落的；（天气）干冷晴朗的", "example": "Give me a crisp answer — I don't need the long version.", "example_cn": "给我一个干脆利落的回答，我不需要长篇大论。", "tip": "薯片英式叫 crisps；职场夸人 crisp = 简洁有力，a crisp analysis / keep it crisp 都常用", "date_added": "2026-11-30", "lang": "en"},
 {"word": "tidy", "phonetic": "/ˈtaɪdi/", "meaning": "整洁的；收拾整理；相当可观的（a tidy sum）", "example": "After the project wrapped up, the team took home a tidy bonus.", "example_cn": "项目结束后，团队拿到了一笔可观的奖金。", "tip": "tidy up = 收拾；a tidy sum/profit = 一笔不小的钱——从「整齐」引申为「像样、可观」", "date_added": "2026-11-30", "lang": "en"},
-{"word": "spoiled", "phonetic": "/spɔɪld/", "meaning": "宠坏的；（食物）变质的；被破坏的", "example": "The kids were spoiled rotten, and the rain spoiled our picnic.", "example_cn": "孩子们被宠坏了，而雨又毁了我们的野餐。", "tip": "spoil 三义：宠坏（spoiled kid）、变质（milk went spoiled）、破坏（spoil the mood）；spoiled for choice = 挑花眼", "date_added": "2026-11-30", "lang": "en"}
+{"word": "spoiled", "phonetic": "/spɔɪld/", "meaning": "宠坏的；（食物）变质的；被破坏的", "example": "The kids were spoiled rotten, and the rain spoiled our picnic.", "example_cn": "孩子们被宠坏了，而雨又毁了我们的野餐。", "tip": "spoil 三义：宠坏（spoiled kid）、变质（milk went spoiled）、破坏（spoil the mood）；spoiled for choice = 挑花眼", "date_added": "2026-11-30", "lang": "en"},
+{"word": "crease", "phonetic": "/kriːs/", "meaning": "折痕、皱纹；（使）起褶皱；关键时刻（in the crease 棒球/冰球术语）", "example": "The report got badly creased in my bag before the meeting.", "example_cn": "开会前，这份报告在我包里被压得全是褶子。", "tip": "联想 increase（增长）：去掉 in 就是一道「折痕」；踩到鞋面折痕处 crinkle-crack 的画面帮你锁定读音", "date_added": "2026-12-01", "lang": "en"},
+{"word": "knead", "phonetic": "/niːd/", "meaning": "揉捏（面团）；按摩（肌肉）", "example": "The baker kneads the dough for ten minutes until it turns smooth.", "example_cn": "面包师把面团揉了十分钟，直到表面光滑。", "tip": "k 不发音，读音同 need——「揉面 is what you knead，需要的就是它」；按摩店也用 knead one's shoulders", "date_added": "2026-12-01", "lang": "en"},
+{"word": "rinse", "phonetic": "/rɪns/", "meaning": "冲洗、涮洗；（快速）漱口；染发剂（rinse）", "example": "Rinse the dishes with hot water before you put them in the rack.", "example_cn": "把碗碟用热水冲一冲再放进沥水架。", "tip": "洗发水说明三连：lather（起泡）→ rinse（冲净）→ repeat；程序员圈还流行 rinse and repeat = 重复同样流程", "date_added": "2026-12-01", "lang": "en"},
+{"word": "smudge", "phonetic": "/smʌdʒ/", "meaning": "污迹、模糊的痕迹；（把字迹）弄脏、弄模糊", "example": "Don't touch the paper — the ink will smudge.", "example_cn": "别碰这张纸，墨水会蹭花。", "tip": "唇膏蹭花叫 smudge，指纹蹭屏幕也是 smudge；记法：smudge 里藏个 mud（泥）——蹭上泥就有污迹", "date_added": "2026-12-01", "lang": "en"},
+{"word": "sprain", "phonetic": "/spreɪn/", "meaning": "扭伤（关节，尤指脚踝/手腕）", "example": "He sprained his ankle stepping off the curb this morning.", "example_cn": "他今早下台阶时把脚踝扭了。", "tip": "与 strain（拉伤肌肉）对照记：关节扭了是 sprain，肌肉拉伤是 strain；扭伤脚踝日常高频 sprain one's ankle", "date_added": "2026-12-01", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
