@@ -6666,7 +6666,63 @@ var EMBEDDED_JA = [
   "tip": "\"延長\"＝拉长，\"ケーブル\"＝电缆。酒店想续住也说\"宿泊を延長する\"——同一个词既能延长电线也能延长住宿。",
   "date_added": "2026-12-01",
   "lang": "ja"
-}];
+},
+{
+  "word": "イヤホン",
+  "reading": "イヤホン",
+  "romaji": "iyahon",
+  "meaning": "耳机",
+  "example": "会議の音声はイヤホンで聞くと、まわりの迷惑になりません。",
+  "example_cn": "会议声音用耳机听，就不会吵到周围的人。",
+  "tip": "来自英语 earphone。开放办公区接线上会，先说一句\"イヤホンで聞いてます\"（我用耳机听），比道歉更早化解噪音问题。",
+  "date_added": "2026-12-02",
+  "lang": "ja"
+},
+{
+  "word": "タップ",
+  "reading": "タップ",
+  "romaji": "tappu",
+  "meaning": "插排；电源插板",
+  "example": "コンセントが一つしかないので、タップを持ってきました。",
+  "example_cn": "插座只有一个，所以我带了插排来。",
+  "tip": "来自英语 tap。全称\"電源タップ\"，口语只说\"タップ\"。会议室插座永远不够，一个タップ就是社交货币。",
+  "date_added": "2026-12-02",
+  "lang": "ja"
+},
+{
+  "word": "接続",
+  "reading": "せつぞく",
+  "romaji": "setsuzoku",
+  "meaning": "连接（网络、设备）",
+  "example": "Wi-Fiの接続が不安定で、画面が止まってしまいました。",
+  "example_cn": "Wi-Fi 连接不稳定，画面卡住了。",
+  "tip": "接线、联网、连投影，日语全用这一个词：○○に接続する。屏幕弹出\"接続エラー\"时，主持人最先深呼吸。",
+  "date_added": "2026-12-02",
+  "lang": "ja"
+},
+{
+  "word": "画面",
+  "reading": "がめん",
+  "romaji": "gamen",
+  "meaning": "屏幕；画面",
+  "example": "画面を共有しましたので、ご覧ください。",
+  "example_cn": "我已经共享屏幕了，请看这边。",
+  "tip": "\"画面共有\"＝共享屏幕。モニター是硬件，画面是屏幕上显示的内容。投屏失败率最高的一句试探：\"画面、見えてますか\"。",
+  "date_added": "2026-12-02",
+  "lang": "ja"
+},
+{
+  "word": "パスワード",
+  "reading": "パスワード",
+  "romaji": "pasuwaado",
+  "meaning": "密码",
+  "example": "会議室のWi-Fiのパスワードを教えていただけますか。",
+  "example_cn": "能告诉我会议室 Wi-Fi 的密码吗？",
+  "tip": "来自英语 password。日本酒店 Wi-Fi 密码常印在房卡套背面，一句\"パスワードは何ですか\"走遍全球。",
+  "date_added": "2026-12-02",
+  "lang": "ja"
+}
+];
 
 var EMBEDDED_KIDS = [
   {"word":"hello","phonetic":"/həˈləʊ/","meaning":"int. 你好；喂（打招呼、接电话）","example":"Hello! I'm Lily.","example_cn":"你好！我是莉莉。","tip":"见面先说 hello，分手说 goodbye。拼写里有两个 l，别漏：h-e-l-l-o。接电话第一句也说 Hello?，就是「喂」。","date_added":"2026-11-23","lang":"kids","grade":"一上","unit":"Unit 1 Hello!"},
