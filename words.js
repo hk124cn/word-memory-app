@@ -1,5 +1,6 @@
-// 英语词库（858词）
+// 英语词库（863词）
 var EMBEDDED_EN = [
+
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
   {"word": "concise", "phonetic": "/kənˈsaɪs/", "meaning": "简明的、简洁的", "example": "Please keep your report concise and to the point.", "example_cn": "请让你的报告简洁明了、切中要点。", "tip": "con（完全）+ cise（切）= 把多余的都切掉 = 简洁", "date_added": "2026-06-06", "lang": "en"},
   {"word": "leverage", "phonetic": "/ˈlevərɪdʒ/", "meaning": "利用、借助；杠杆", "example": "We can leverage social media to grow our brand.", "example_cn": "我们可以利用社交媒体来扩大品牌影响力。", "tip": "lever（杠杆）+ age = 用杠杆原理撬动资源", "date_added": "2026-06-06", "lang": "en"},
@@ -857,7 +858,12 @@ var EMBEDDED_EN = [
 {"word": "knead", "phonetic": "/niːd/", "meaning": "揉捏（面团）；按摩（肌肉）", "example": "The baker kneads the dough for ten minutes until it turns smooth.", "example_cn": "面包师把面团揉了十分钟，直到表面光滑。", "tip": "k 不发音，读音同 need——「揉面 is what you knead，需要的就是它」；按摩店也用 knead one's shoulders", "date_added": "2026-12-01", "lang": "en"},
 {"word": "rinse", "phonetic": "/rɪns/", "meaning": "冲洗、涮洗；（快速）漱口；染发剂（rinse）", "example": "Rinse the dishes with hot water before you put them in the rack.", "example_cn": "把碗碟用热水冲一冲再放进沥水架。", "tip": "洗发水说明三连：lather（起泡）→ rinse（冲净）→ repeat；程序员圈还流行 rinse and repeat = 重复同样流程", "date_added": "2026-12-01", "lang": "en"},
 {"word": "smudge", "phonetic": "/smʌdʒ/", "meaning": "污迹、模糊的痕迹；（把字迹）弄脏、弄模糊", "example": "Don't touch the paper — the ink will smudge.", "example_cn": "别碰这张纸，墨水会蹭花。", "tip": "唇膏蹭花叫 smudge，指纹蹭屏幕也是 smudge；记法：smudge 里藏个 mud（泥）——蹭上泥就有污迹", "date_added": "2026-12-01", "lang": "en"},
-{"word": "sprain", "phonetic": "/spreɪn/", "meaning": "扭伤（关节，尤指脚踝/手腕）", "example": "He sprained his ankle stepping off the curb this morning.", "example_cn": "他今早下台阶时把脚踝扭了。", "tip": "与 strain（拉伤肌肉）对照记：关节扭了是 sprain，肌肉拉伤是 strain；扭伤脚踝日常高频 sprain one's ankle", "date_added": "2026-12-01", "lang": "en"}
+{"word": "sprain", "phonetic": "/spreɪn/", "meaning": "扭伤（关节，尤指脚踝/手腕）", "example": "He sprained his ankle stepping off the curb this morning.", "example_cn": "他今早下台阶时把脚踝扭了。", "tip": "与 strain（拉伤肌肉）对照记：关节扭了是 sprain，肌肉拉伤是 strain；扭伤脚踝日常高频 sprain one's ankle", "date_added": "2026-12-01", "lang": "en"},
+  {"word": "touchpoint", "phonetic": "/ˈtʌtʃpɔɪnt/", "meaning": "接触点、触点（客户与品牌/企业互动的环节）", "example": "Every customer touchpoint should reflect our brand values.", "example_cn": "每一个客户触点都应体现我们的品牌价值。", "tip": "touch（接触）+ point（点）= 接触点；职场高频搭配 customer touchpoint（客户触点）", "date_added": "2026-12-02", "lang": "en"},
+  {"word": "workaround", "phonetic": "/ˈwɜːrkəraʊnd/", "meaning": "变通办法、权宜之计（绕过问题的临时解法）", "example": "We found a quick workaround while waiting for the official fix.", "example_cn": "在等待正式修复期间，我们找到了一个快速变通办法。", "tip": "work（干活）+ around（绕过）= 绕开障碍把事办成 = 变通办法", "date_added": "2026-12-02", "lang": "en"},
+  {"word": "cupboard", "phonetic": "/ˈkʌbərd/", "meaning": "橱柜、碗柜、衣柜", "example": "I keep the dishes in the kitchen cupboard.", "example_cn": "我把碗碟放在厨房的橱柜里。", "tip": "cup（杯）+ board（板）= 放杯碟的板架 → 橱柜；注意 p 不发音，读作 /ˈkʌbərd/", "date_added": "2026-12-02", "lang": "en"},
+  {"word": "floss", "phonetic": "/flɒs/", "meaning": "牙线；用牙线清洁（牙齿）", "example": "Remember to floss your teeth every night before bed.", "example_cn": "记得每晚睡前用牙线清洁牙齿。", "tip": "牙医最爱说 brush and floss（刷牙加牙线）；floss 作动词直接指'用牙线剔牙'", "date_added": "2026-12-02", "lang": "en"},
+  {"word": "sync", "phonetic": "/sɪŋk/", "meaning": "同步（synchronization 的缩写）；使协调一致", "example": "Let's sync up before the meeting to align on our talking points.", "example_cn": "开会前我们先碰头对齐一下要点。", "tip": "sync = synchronize 缩写；get in sync 是'步调一致'，职场高频 sync up（碰头对齐）", "date_added": "2026-12-02", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
