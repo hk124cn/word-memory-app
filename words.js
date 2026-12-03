@@ -1,4 +1,4 @@
-// 英语词库（863词）
+// 英语词库（868词）
 var EMBEDDED_EN = [
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
@@ -863,7 +863,12 @@ var EMBEDDED_EN = [
   {"word": "workaround", "phonetic": "/ˈwɜːrkəraʊnd/", "meaning": "变通办法、权宜之计（绕过问题的临时解法）", "example": "We found a quick workaround while waiting for the official fix.", "example_cn": "在等待正式修复期间，我们找到了一个快速变通办法。", "tip": "work（干活）+ around（绕过）= 绕开障碍把事办成 = 变通办法", "date_added": "2026-12-02", "lang": "en"},
   {"word": "cupboard", "phonetic": "/ˈkʌbərd/", "meaning": "橱柜、碗柜、衣柜", "example": "I keep the dishes in the kitchen cupboard.", "example_cn": "我把碗碟放在厨房的橱柜里。", "tip": "cup（杯）+ board（板）= 放杯碟的板架 → 橱柜；注意 p 不发音，读作 /ˈkʌbərd/", "date_added": "2026-12-02", "lang": "en"},
   {"word": "floss", "phonetic": "/flɒs/", "meaning": "牙线；用牙线清洁（牙齿）", "example": "Remember to floss your teeth every night before bed.", "example_cn": "记得每晚睡前用牙线清洁牙齿。", "tip": "牙医最爱说 brush and floss（刷牙加牙线）；floss 作动词直接指'用牙线剔牙'", "date_added": "2026-12-02", "lang": "en"},
-  {"word": "sync", "phonetic": "/sɪŋk/", "meaning": "同步（synchronization 的缩写）；使协调一致", "example": "Let's sync up before the meeting to align on our talking points.", "example_cn": "开会前我们先碰头对齐一下要点。", "tip": "sync = synchronize 缩写；get in sync 是'步调一致'，职场高频 sync up（碰头对齐）", "date_added": "2026-12-02", "lang": "en"}
+  {"word": "sync", "phonetic": "/sɪŋk/", "meaning": "同步（synchronization 的缩写）；使协调一致", "example": "Let's sync up before the meeting to align on our talking points.", "example_cn": "开会前我们先碰头对齐一下要点。", "tip": "sync = synchronize 缩写；get in sync 是'步调一致'，职场高频 sync up（碰头对齐）", "date_added": "2026-12-02", "lang": "en"},
+{"word": "soggy", "phonetic": "/ˈsɒɡi/", "meaning": "湿透的、泡软的（食物/纸/地面）；湿哒哒的", "example": "I left the cereal too long and it went all soggy.", "example_cn": "麦片泡太久了，全都泡软发潮了。", "tip": "记 sog（湿地）+ -gy；受潮的饼干、雨里的报纸都叫 soggy；烘焙比赛常批评 soggy bottom（湿底派皮）；职场里 a soggy argument = 软弱无力的论点", "date_added": "2026-12-03", "lang": "en"},
+{"word": "sneeze", "phonetic": "/sniːz/", "meaning": "打喷嚏；喷嚏（a sneeze）", "example": "The dust made me sneeze three times in a row.", "example_cn": "灰尘呛得我连打了三个喷嚏。", "tip": "职场高频习语 not to be sneezed at = 「不容小觑、值得考虑」（That offer is not to be sneezed at.）；拼写联想 sneeze 里有个 ee，喷嚏出来像 \"a-choo\" 之后的 eee", "date_added": "2026-12-03", "lang": "en"},
+{"word": "hem", "phonetic": "/hem/", "meaning": "（衣物的）折边、贴边；给…缝边；（说话时）哼哼支吾（hem and haw）", "example": "These trousers are too long — I need to have the hem taken up.", "example_cn": "这条裤子太长了，我得把裤脚缝短一点。", "tip": "职场口语 hem and haw = 支支吾吾、犹豫不决（He hemmed and hawed before answering.）；缝纫时 hem line 是下摆线；记忆：缝 hem 边时嘴里哼哼 \"hem…\"", "date_added": "2026-12-03", "lang": "en"},
+{"word": "moth", "phonetic": "/mɒθ/", "meaning": "蛾、飞蛾；（复数 moths）蛀虫", "example": "Keep wool sweaters in a sealed box or moths will eat holes in them.", "example_cn": "毛衣要放密封箱里，不然蛀虫会在上面咬出洞。", "tip": "moth 和 mouth 只差一个 u——飞蛾扑火般往嘴里扑？；引申 mothball 名词是樟脑丸、动词是「封存搁置」（mothball the project）", "date_added": "2026-12-03", "lang": "en"},
+{"word": "ironing", "phonetic": "/ˈaɪənɪŋ/", "meaning": "熨烫（衣物）；熨好的衣物（a pile of ironing）", "example": "I spent Sunday evening doing the ironing while watching TV.", "example_cn": "周日晚边看电视边把衣服熨了。", "tip": "iron（熨斗/铁）+ -ing；职场习语 iron out = 消除（分歧、问题）（Let's iron out the details.）——把皱褶熨平就是把问题抹平；注意 iron 的 r 不发音 /ˈaɪən/", "date_added": "2026-12-03", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
