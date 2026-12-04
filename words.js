@@ -1,4 +1,4 @@
-// 英语词库（868词）
+// 英语词库（873词）
 var EMBEDDED_EN = [
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
@@ -868,7 +868,12 @@ var EMBEDDED_EN = [
 {"word": "sneeze", "phonetic": "/sniːz/", "meaning": "打喷嚏；喷嚏（a sneeze）", "example": "The dust made me sneeze three times in a row.", "example_cn": "灰尘呛得我连打了三个喷嚏。", "tip": "职场高频习语 not to be sneezed at = 「不容小觑、值得考虑」（That offer is not to be sneezed at.）；拼写联想 sneeze 里有个 ee，喷嚏出来像 \"a-choo\" 之后的 eee", "date_added": "2026-12-03", "lang": "en"},
 {"word": "hem", "phonetic": "/hem/", "meaning": "（衣物的）折边、贴边；给…缝边；（说话时）哼哼支吾（hem and haw）", "example": "These trousers are too long — I need to have the hem taken up.", "example_cn": "这条裤子太长了，我得把裤脚缝短一点。", "tip": "职场口语 hem and haw = 支支吾吾、犹豫不决（He hemmed and hawed before answering.）；缝纫时 hem line 是下摆线；记忆：缝 hem 边时嘴里哼哼 \"hem…\"", "date_added": "2026-12-03", "lang": "en"},
 {"word": "moth", "phonetic": "/mɒθ/", "meaning": "蛾、飞蛾；（复数 moths）蛀虫", "example": "Keep wool sweaters in a sealed box or moths will eat holes in them.", "example_cn": "毛衣要放密封箱里，不然蛀虫会在上面咬出洞。", "tip": "moth 和 mouth 只差一个 u——飞蛾扑火般往嘴里扑？；引申 mothball 名词是樟脑丸、动词是「封存搁置」（mothball the project）", "date_added": "2026-12-03", "lang": "en"},
-{"word": "ironing", "phonetic": "/ˈaɪənɪŋ/", "meaning": "熨烫（衣物）；熨好的衣物（a pile of ironing）", "example": "I spent Sunday evening doing the ironing while watching TV.", "example_cn": "周日晚边看电视边把衣服熨了。", "tip": "iron（熨斗/铁）+ -ing；职场习语 iron out = 消除（分歧、问题）（Let's iron out the details.）——把皱褶熨平就是把问题抹平；注意 iron 的 r 不发音 /ˈaɪən/", "date_added": "2026-12-03", "lang": "en"}
+{"word": "ironing", "phonetic": "/ˈaɪənɪŋ/", "meaning": "熨烫（衣物）；熨好的衣物（a pile of ironing）", "example": "I spent Sunday evening doing the ironing while watching TV.", "example_cn": "周日晚边看电视边把衣服熨了。", "tip": "iron（熨斗/铁）+ -ing；职场习语 iron out = 消除（分歧、问题）（Let's iron out the details.）——把皱褶熨平就是把问题抹平；注意 iron 的 r 不发音 /ˈaɪən/", "date_added": "2026-12-03", "lang": "en"},
+{"word": "hustle", "phonetic": "/ˈhʌsl/", "meaning": "匆忙、使劲干；推销、兜售；（名词）忙碌喧嚣", "example": "She hustled to finish the report before the boss came back.", "example_cn": "老板回来前她赶紧把报告赶完了。", "tip": "生活里 the hustle and bustle = 熙来攘往的喧嚣；职场里 side hustle = 副业、hustle culture = 内卷拼命文化；动词 hustle 比 hurry 更带「拼命赶、使劲张罗」的劲", "date_added": "2026-12-04", "lang": "en"},
+{"word": "plateau", "phonetic": "/ˈplætoʊ/", "meaning": "高原；（增长后的）停滞期、平台期", "example": "Sales hit a plateau and stopped growing for several months.", "example_cn": "销售额碰到平台期，好几个月都没再增长。", "tip": "地理上的高原 = 平顶高地；引申到职场/健身就是「涨不动了的平台期」：hit/reach a plateau（卡在瓶颈）、break through the plateau（突破平台期）", "date_added": "2026-12-04", "lang": "en"},
+{"word": "hurdle", "phonetic": "/ˈhɜːrdl/", "meaning": "跨栏；障碍、难关", "example": "We still have several hurdles to clear before the product launches.", "example_cn": "产品发布前我们还有几道难关要过。", "tip": "体育里的跨栏 = 要跳过去的那道栏杆；职场里 a hurdle to overcome = 待克服的障碍，clear a hurdle = 闯过一关，比 obstacle 更有「一个一个跨过去」的画面", "date_added": "2026-12-04", "lang": "en"},
+{"word": "stamina", "phonetic": "/ˈstæmɪnə/", "meaning": "体力、耐力、持久力", "example": "Long hours at the office require a lot of stamina.", "example_cn": "在办公室长时间工作很需要耐力。", "tip": "运动里指体能耐力，职场里指「扛得住长时间高强度」的持久力；和 stamina 同源的 dormant（休眠）都带 sta（站立）——站得久就是耐力", "date_added": "2026-12-04", "lang": "en"},
+{"word": "tradeoff", "phonetic": "/ˈtreɪdɔːf/", "meaning": "权衡、取舍（两难之间的折中）", "example": "There is always a tradeoff between speed and quality.", "example_cn": "速度和质量之间总要有所取舍。", "tip": "trade（交换）+ off = 用一样东西换另一样 = 取舍；职场高频：a tradeoff between A and B。也写作 trade-off（带连字符）", "date_added": "2026-12-04", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
