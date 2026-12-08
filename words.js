@@ -1,4 +1,4 @@
-// 英语词库（873词）
+// 英语词库（878词）
 var EMBEDDED_EN = [
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
@@ -873,7 +873,12 @@ var EMBEDDED_EN = [
 {"word": "plateau", "phonetic": "/ˈplætoʊ/", "meaning": "高原；（增长后的）停滞期、平台期", "example": "Sales hit a plateau and stopped growing for several months.", "example_cn": "销售额碰到平台期，好几个月都没再增长。", "tip": "地理上的高原 = 平顶高地；引申到职场/健身就是「涨不动了的平台期」：hit/reach a plateau（卡在瓶颈）、break through the plateau（突破平台期）", "date_added": "2026-12-04", "lang": "en"},
 {"word": "hurdle", "phonetic": "/ˈhɜːrdl/", "meaning": "跨栏；障碍、难关", "example": "We still have several hurdles to clear before the product launches.", "example_cn": "产品发布前我们还有几道难关要过。", "tip": "体育里的跨栏 = 要跳过去的那道栏杆；职场里 a hurdle to overcome = 待克服的障碍，clear a hurdle = 闯过一关，比 obstacle 更有「一个一个跨过去」的画面", "date_added": "2026-12-04", "lang": "en"},
 {"word": "stamina", "phonetic": "/ˈstæmɪnə/", "meaning": "体力、耐力、持久力", "example": "Long hours at the office require a lot of stamina.", "example_cn": "在办公室长时间工作很需要耐力。", "tip": "运动里指体能耐力，职场里指「扛得住长时间高强度」的持久力；和 stamina 同源的 dormant（休眠）都带 sta（站立）——站得久就是耐力", "date_added": "2026-12-04", "lang": "en"},
-{"word": "tradeoff", "phonetic": "/ˈtreɪdɔːf/", "meaning": "权衡、取舍（两难之间的折中）", "example": "There is always a tradeoff between speed and quality.", "example_cn": "速度和质量之间总要有所取舍。", "tip": "trade（交换）+ off = 用一样东西换另一样 = 取舍；职场高频：a tradeoff between A and B。也写作 trade-off（带连字符）", "date_added": "2026-12-04", "lang": "en"}
+{"word": "tradeoff", "phonetic": "/ˈtreɪdɔːf/", "meaning": "权衡、取舍（两难之间的折中）", "example": "There is always a tradeoff between speed and quality.", "example_cn": "速度和质量之间总要有所取舍。", "tip": "trade（交换）+ off = 用一样东西换另一样 = 取舍；职场高频：a tradeoff between A and B。也写作 trade-off（带连字符）", "date_added": "2026-12-04", "lang": "en"},
+{"word": "grind", "phonetic": "/ɡraɪnd/", "meaning": "磨碎、碾磨；苦干、苦差事", "example": "The daily grind of commuting can wear you down.", "example_cn": "每天通勤的苦差事会把人磨垮。", "tip": "字面是「磨碎」——咖啡豆要 grind 才成粉；职场里 the daily grind = 日复一日的苦役，grind away at a task = 埋头苦干，和 12-04 的 hustle（拼命赶）是近亲但 grind 更强调「枯燥又费力」", "date_added": "2026-12-08", "lang": "en"},
+{"word": "hiccup", "phonetic": "/ˈhɪkʌp/", "meaning": "打嗝；小故障、暂时的小插曲", "example": "There were a few hiccups, but the launch went smoothly overall.", "example_cn": "中间出了几个小插曲，但发布整体很顺利。", "tip": "身体上是打嗝——止不住的小动静；商务场景里常指「小状况」：a minor hiccup in the schedule（日程上的小磕绊），比 problem 轻、比 glitch 口语化", "date_added": "2026-12-08", "lang": "en"},
+{"word": "blink", "phonetic": "/blɪŋk/", "meaning": "眨眼；一瞬间", "example": "In the blink of an eye, the whole quarter was over.", "example_cn": "一眨眼，整个季度就过去了。", "tip": "眨眼一次就是一瞬间：in the blink of an eye = 眨眼之间；另一个高频用法 blink at sth = 对（坏消息/风险）视而不见、没眨眼就接受，如 \"She didn't blink at the price.\"", "date_added": "2026-12-08", "lang": "en"},
+{"word": "stumble", "phonetic": "/ˈstʌmbl/", "meaning": "绊倒、踉跄；结巴；偶然发现", "example": "I stumbled across an old contract while cleaning up the files.", "example_cn": "整理文件时我偶然翻到一份旧合同。", "tip": "走路被绊一下 = stumble；说话「绊一下」= 结巴（stumble over one's words）；stumble across/on = 偶然发现，比 find 更有「撞见」的画面感", "date_added": "2026-12-08", "lang": "en"},
+{"word": "swallow", "phonetic": "/ˈswɒləʊ/", "meaning": "吞咽；咽下（情绪）、忍气吞声", "example": "He had to swallow his pride and ask for help.", "example_cn": "他不得不放下身段去求助。", "tip": "字面是吞东西；情绪也「吞」下去：swallow one's pride（放下自尊）、a hard pill to swallow（难咽下的事实），还有 swallow an insult（忍下侮辱），生活职场都高频", "date_added": "2026-12-08", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
