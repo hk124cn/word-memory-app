@@ -1,4 +1,4 @@
-// 英语词库（878词）
+// 英语词库（883词）
 var EMBEDDED_EN = [
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
@@ -878,7 +878,12 @@ var EMBEDDED_EN = [
 {"word": "hiccup", "phonetic": "/ˈhɪkʌp/", "meaning": "打嗝；小故障、暂时的小插曲", "example": "There were a few hiccups, but the launch went smoothly overall.", "example_cn": "中间出了几个小插曲，但发布整体很顺利。", "tip": "身体上是打嗝——止不住的小动静；商务场景里常指「小状况」：a minor hiccup in the schedule（日程上的小磕绊），比 problem 轻、比 glitch 口语化", "date_added": "2026-12-08", "lang": "en"},
 {"word": "blink", "phonetic": "/blɪŋk/", "meaning": "眨眼；一瞬间", "example": "In the blink of an eye, the whole quarter was over.", "example_cn": "一眨眼，整个季度就过去了。", "tip": "眨眼一次就是一瞬间：in the blink of an eye = 眨眼之间；另一个高频用法 blink at sth = 对（坏消息/风险）视而不见、没眨眼就接受，如 \"She didn't blink at the price.\"", "date_added": "2026-12-08", "lang": "en"},
 {"word": "stumble", "phonetic": "/ˈstʌmbl/", "meaning": "绊倒、踉跄；结巴；偶然发现", "example": "I stumbled across an old contract while cleaning up the files.", "example_cn": "整理文件时我偶然翻到一份旧合同。", "tip": "走路被绊一下 = stumble；说话「绊一下」= 结巴（stumble over one's words）；stumble across/on = 偶然发现，比 find 更有「撞见」的画面感", "date_added": "2026-12-08", "lang": "en"},
-{"word": "swallow", "phonetic": "/ˈswɒləʊ/", "meaning": "吞咽；咽下（情绪）、忍气吞声", "example": "He had to swallow his pride and ask for help.", "example_cn": "他不得不放下身段去求助。", "tip": "字面是吞东西；情绪也「吞」下去：swallow one's pride（放下自尊）、a hard pill to swallow（难咽下的事实），还有 swallow an insult（忍下侮辱），生活职场都高频", "date_added": "2026-12-08", "lang": "en"}
+{"word": "swallow", "phonetic": "/ˈswɒləʊ/", "meaning": "吞咽；咽下（情绪）、忍气吞声", "example": "He had to swallow his pride and ask for help.", "example_cn": "他不得不放下身段去求助。", "tip": "字面是吞东西；情绪也「吞」下去：swallow one's pride（放下自尊）、a hard pill to swallow（难咽下的事实），还有 swallow an insult（忍下侮辱），生活职场都高频", "date_added": "2026-12-08", "lang": "en"},
+{"word": "shrug", "phonetic": "/ʃrʌɡ/", "meaning": "耸肩；（对某事）不予理会、一笑置之（shrug off）", "example": "She shrugged off the criticism and kept working.", "example_cn": "她对批评一笑置之，继续干活。", "tip": "生活里耸肩表示\"我不知道 / 无所谓\"；职场高频 shrug off = 对批评、压力、坏消息一笑置之、不放在心上", "date_added": "2026-12-09", "lang": "en"},
+{"word": "chew", "phonetic": "/tʃuː/", "meaning": "咀嚼；仔细考虑（chew over）；狠狠训斥（chew out）", "example": "Let me chew it over before I give you an answer.", "example_cn": "让我先仔细考虑一下再答复你。", "tip": "本义是咀嚼；chew over 像\"反复嚼\"一样仔细琢磨，chew out 被上司\"嚼\"一顿 = 狠狠训斥", "date_added": "2026-12-09", "lang": "en"},
+{"word": "scratch", "phonetic": "/skrætʃ/", "meaning": "抓、挠、刮；从零开始（from scratch）", "example": "We built the whole system from scratch.", "example_cn": "我们从头开始搭建了整套系统。", "tip": "生活里是抓挠刮擦；职场高频 from scratch = 从零开始（没有现成基础），scratch the surface = 只触及表面、浅尝辄止", "date_added": "2026-12-09", "lang": "en"},
+{"word": "sore", "phonetic": "/sɔːr/", "meaning": "疼痛的、酸痛的；恼火的、敏感的", "example": "Budget cuts are a sore point with the whole team.", "example_cn": "削减预算是整个团队的敏感话题。", "tip": "身体酸痛是 sore；引申 sore point = 痛点 / 一提就炸的敏感话题，sore loser = 输不起的人", "date_added": "2026-12-09", "lang": "en"},
+{"word": "grumble", "phonetic": "/ˈɡrʌmbl/", "meaning": "抱怨、发牢骚；低声嘟囔", "example": "He grumbled about the long hours but stayed late anyway.", "example_cn": "他嘴上抱怨工时长，但还是留下来加班了。", "tip": "grumble 像胃里\"咕噜\"声一样低声抱怨；职场 grumble about = 发牢骚，比 complain 更口语、带点嘟囔", "date_added": "2026-12-09", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
