@@ -1,4 +1,4 @@
-// 英语词库（883词）
+// 英语词库（888词）
 var EMBEDDED_EN = [
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
@@ -883,7 +883,12 @@ var EMBEDDED_EN = [
 {"word": "chew", "phonetic": "/tʃuː/", "meaning": "咀嚼；仔细考虑（chew over）；狠狠训斥（chew out）", "example": "Let me chew it over before I give you an answer.", "example_cn": "让我先仔细考虑一下再答复你。", "tip": "本义是咀嚼；chew over 像\"反复嚼\"一样仔细琢磨，chew out 被上司\"嚼\"一顿 = 狠狠训斥", "date_added": "2026-12-09", "lang": "en"},
 {"word": "scratch", "phonetic": "/skrætʃ/", "meaning": "抓、挠、刮；从零开始（from scratch）", "example": "We built the whole system from scratch.", "example_cn": "我们从头开始搭建了整套系统。", "tip": "生活里是抓挠刮擦；职场高频 from scratch = 从零开始（没有现成基础），scratch the surface = 只触及表面、浅尝辄止", "date_added": "2026-12-09", "lang": "en"},
 {"word": "sore", "phonetic": "/sɔːr/", "meaning": "疼痛的、酸痛的；恼火的、敏感的", "example": "Budget cuts are a sore point with the whole team.", "example_cn": "削减预算是整个团队的敏感话题。", "tip": "身体酸痛是 sore；引申 sore point = 痛点 / 一提就炸的敏感话题，sore loser = 输不起的人", "date_added": "2026-12-09", "lang": "en"},
-{"word": "grumble", "phonetic": "/ˈɡrʌmbl/", "meaning": "抱怨、发牢骚；低声嘟囔", "example": "He grumbled about the long hours but stayed late anyway.", "example_cn": "他嘴上抱怨工时长，但还是留下来加班了。", "tip": "grumble 像胃里\"咕噜\"声一样低声抱怨；职场 grumble about = 发牢骚，比 complain 更口语、带点嘟囔", "date_added": "2026-12-09", "lang": "en"}
+{"word": "grumble", "phonetic": "/ˈɡrʌmbl/", "meaning": "抱怨、发牢骚；低声嘟囔", "example": "He grumbled about the long hours but stayed late anyway.", "example_cn": "他嘴上抱怨工时长，但还是留下来加班了。", "tip": "grumble 像胃里\"咕噜\"声一样低声抱怨；职场 grumble about = 发牢骚，比 complain 更口语、带点嘟囔", "date_added": "2026-12-09", "lang": "en"},
+{"word": "glitch", "phonetic": "/ɡlɪtʃ/", "meaning": "小故障、小毛病；（程序/设备）失灵", "example": "There was a small glitch in the system, but we fixed it quickly.", "example_cn": "系统出了点小故障，但我们很快修好了。", "tip": "本义是\"短暂的小故障\"，多指电子设备或程序出错；职场常说 a glitch in the system = 系统小故障，也用来委婉给小问题找台阶：It was just a glitch（只是个小意外）", "date_added": "2026-12-10", "lang": "en"},
+{"word": "flaw", "phonetic": "/flɔː/", "meaning": "缺陷、瑕疵、漏洞", "example": "We found a fatal flaw in the plan before launch.", "example_cn": "我们在上线前发现了方案里一个致命的漏洞。", "tip": "高频搭配 fatal flaw（致命缺陷）、flawless（完美无瑕）；和 flow（流动）只差一个字母，记成\"方案里流（flow）不过去的那道坎就是 flaw（漏洞）\"", "date_added": "2026-12-10", "lang": "en"},
+{"word": "sideline", "phonetic": "/ˈsaɪdlaɪn/", "meaning": "副业、兼职；使退居次要、排挤到一边", "example": "She started a sideline selling handmade jewelry.", "example_cn": "她做起了一份卖手工首饰的副业。", "tip": "side（旁边）+ line（线）= 站在\"主线\"旁边干的事 = 副业；被动 be sidelined = 被晾到一边、被边缘化，职场高频", "date_added": "2026-12-10", "lang": "en"},
+{"word": "ramp", "phonetic": "/ræmp/", "meaning": "斜坡；（价格等）猛涨；加码、加大力度（ramp up）", "example": "We plan to ramp up production before the holiday season.", "example_cn": "我们计划在假日季前加大生产力度。", "tip": "本义是\"斜坡\"，顺着坡往上爬就是 ramp up（加码、提升），反义 ramp down（缩减）；职场里 ramp up efforts/spending 很常见", "date_added": "2026-12-10", "lang": "en"},
+{"word": "cramp", "phonetic": "/kræmp/", "meaning": "抽筋、痉挛；束缚、限制（发挥）", "example": "Tight deadlines can cramp your creativity.", "example_cn": "紧迫的截止日期会束缚你的创造力。", "tip": "游泳前腿抽筋叫 cramp；引申「让施展空间变小」= 束缚，习语 cramp 某人的 style = 束缚手脚、扫兴；和 ramp（斜坡）只差开头一个 c，可一起记", "date_added": "2026-12-10", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
