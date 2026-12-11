@@ -1,4 +1,4 @@
-// 英语词库（888词）
+// 英语词库（893词）
 var EMBEDDED_EN = [
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
@@ -888,7 +888,12 @@ var EMBEDDED_EN = [
 {"word": "flaw", "phonetic": "/flɔː/", "meaning": "缺陷、瑕疵、漏洞", "example": "We found a fatal flaw in the plan before launch.", "example_cn": "我们在上线前发现了方案里一个致命的漏洞。", "tip": "高频搭配 fatal flaw（致命缺陷）、flawless（完美无瑕）；和 flow（流动）只差一个字母，记成\"方案里流（flow）不过去的那道坎就是 flaw（漏洞）\"", "date_added": "2026-12-10", "lang": "en"},
 {"word": "sideline", "phonetic": "/ˈsaɪdlaɪn/", "meaning": "副业、兼职；使退居次要、排挤到一边", "example": "She started a sideline selling handmade jewelry.", "example_cn": "她做起了一份卖手工首饰的副业。", "tip": "side（旁边）+ line（线）= 站在\"主线\"旁边干的事 = 副业；被动 be sidelined = 被晾到一边、被边缘化，职场高频", "date_added": "2026-12-10", "lang": "en"},
 {"word": "ramp", "phonetic": "/ræmp/", "meaning": "斜坡；（价格等）猛涨；加码、加大力度（ramp up）", "example": "We plan to ramp up production before the holiday season.", "example_cn": "我们计划在假日季前加大生产力度。", "tip": "本义是\"斜坡\"，顺着坡往上爬就是 ramp up（加码、提升），反义 ramp down（缩减）；职场里 ramp up efforts/spending 很常见", "date_added": "2026-12-10", "lang": "en"},
-{"word": "cramp", "phonetic": "/kræmp/", "meaning": "抽筋、痉挛；束缚、限制（发挥）", "example": "Tight deadlines can cramp your creativity.", "example_cn": "紧迫的截止日期会束缚你的创造力。", "tip": "游泳前腿抽筋叫 cramp；引申「让施展空间变小」= 束缚，习语 cramp 某人的 style = 束缚手脚、扫兴；和 ramp（斜坡）只差开头一个 c，可一起记", "date_added": "2026-12-10", "lang": "en"}
+{"word": "cramp", "phonetic": "/kræmp/", "meaning": "抽筋、痉挛；束缚、限制（发挥）", "example": "Tight deadlines can cramp your creativity.", "example_cn": "紧迫的截止日期会束缚你的创造力。", "tip": "游泳前腿抽筋叫 cramp；引申「让施展空间变小」= 束缚，习语 cramp 某人的 style = 束缚手脚、扫兴；和 ramp（斜坡）只差开头一个 c，可一起记", "date_added": "2026-12-10", "lang": "en"},
+{"word": "nausea", "phonetic": "/ˈnɔːziə/", "meaning": "恶心、反胃；厌恶感", "example": "The smell of gasoline filled the car and made me feel nausea.", "example_cn": "车里满是汽油味，让我感到恶心。", "tip": "发音接近“闹席”→想呕吐；常见搭配 feel nausea = 感到恶心，名词形式比 sick 更正式，看医生时很常用", "date_added": "2026-12-11", "lang": "en"},
+{"word": "sniffle", "phonetic": "/ˈsnɪfl/", "meaning": "抽鼻子；（因感冒）轻声吸鼻、抽噎", "example": "He had a bad cold and kept sniffing through the meeting.", "example_cn": "他感冒得很严重，开会时不停地抽鼻子。", "tip": "sniff（闻/吸）+ 小词尾 -le = 一下一下地吸鼻子；感冒时常说 have the sniffles = 流鼻涕、鼻塞", "date_added": "2026-12-11", "lang": "en"},
+{"word": "limp", "phonetic": "/lɪmp/", "meaning": "一瘸一拐地走；无力的、柔软的", "example": "He twisted his ankle and limped off the field.", "example_cn": "他扭伤了脚踝，一瘸一拐地离开了球场。", "tip": "l 像站不稳的人，imp 像往旁边歪；a limp handshake = 无力的握手，和 firm（有力）相对", "date_added": "2026-12-11", "lang": "en"},
+{"word": "blister", "phonetic": "/ˈblɪstər/", "meaning": "水泡、疱；（皮肤）磨出水泡", "example": "These new shoes gave me a blister on my heel.", "example_cn": "这双新鞋把我的脚后跟磨出了水泡。", "tip": "新鞋磨脚先 blisters（水泡）再 comfort（舒服）；blister pack = 泡罩包装，blistering pace = 飞快速度", "date_added": "2026-12-11", "lang": "en"},
+{"word": "quirk", "phonetic": "/kwɜːrk/", "meaning": "怪癖、古怪之处；偶然的意外", "example": "One of his little quirks is that he alphabetizes his books.", "example_cn": "他有个小怪癖：喜欢按字母顺序排列书籍。", "tip": "quirk 多指无害的小怪癖，不是 flaw（缺陷）；a quirk of fate = 命运的巧合、造化弄人", "date_added": "2026-12-11", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
