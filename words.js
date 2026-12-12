@@ -1,5 +1,6 @@
-// 英语词库（893词）
+// 英语词库（898词）
 var EMBEDDED_EN = [
+
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
   {"word": "concise", "phonetic": "/kənˈsaɪs/", "meaning": "简明的、简洁的", "example": "Please keep your report concise and to the point.", "example_cn": "请让你的报告简洁明了、切中要点。", "tip": "con（完全）+ cise（切）= 把多余的都切掉 = 简洁", "date_added": "2026-06-06", "lang": "en"},
@@ -893,7 +894,12 @@ var EMBEDDED_EN = [
 {"word": "sniffle", "phonetic": "/ˈsnɪfl/", "meaning": "抽鼻子；（因感冒）轻声吸鼻、抽噎", "example": "He had a bad cold and kept sniffing through the meeting.", "example_cn": "他感冒得很严重，开会时不停地抽鼻子。", "tip": "sniff（闻/吸）+ 小词尾 -le = 一下一下地吸鼻子；感冒时常说 have the sniffles = 流鼻涕、鼻塞", "date_added": "2026-12-11", "lang": "en"},
 {"word": "limp", "phonetic": "/lɪmp/", "meaning": "一瘸一拐地走；无力的、柔软的", "example": "He twisted his ankle and limped off the field.", "example_cn": "他扭伤了脚踝，一瘸一拐地离开了球场。", "tip": "l 像站不稳的人，imp 像往旁边歪；a limp handshake = 无力的握手，和 firm（有力）相对", "date_added": "2026-12-11", "lang": "en"},
 {"word": "blister", "phonetic": "/ˈblɪstər/", "meaning": "水泡、疱；（皮肤）磨出水泡", "example": "These new shoes gave me a blister on my heel.", "example_cn": "这双新鞋把我的脚后跟磨出了水泡。", "tip": "新鞋磨脚先 blisters（水泡）再 comfort（舒服）；blister pack = 泡罩包装，blistering pace = 飞快速度", "date_added": "2026-12-11", "lang": "en"},
-{"word": "quirk", "phonetic": "/kwɜːrk/", "meaning": "怪癖、古怪之处；偶然的意外", "example": "One of his little quirks is that he alphabetizes his books.", "example_cn": "他有个小怪癖：喜欢按字母顺序排列书籍。", "tip": "quirk 多指无害的小怪癖，不是 flaw（缺陷）；a quirk of fate = 命运的巧合、造化弄人", "date_added": "2026-12-11", "lang": "en"}
+{"word": "quirk", "phonetic": "/kwɜːrk/", "meaning": "怪癖、古怪之处；偶然的意外", "example": "One of his little quirks is that he alphabetizes his books.", "example_cn": "他有个小怪癖：喜欢按字母顺序排列书籍。", "tip": "quirk 多指无害的小怪癖，不是 flaw（缺陷）；a quirk of fate = 命运的巧合、造化弄人", "date_added": "2026-12-11", "lang": "en"},
+  {"word": "dashboard", "phonetic": "/ˈdæʃbɔːrd/", "meaning": "仪表盘；（业务的）数据看板、控制面板", "example": "The sales dashboard shows this month's performance at a glance.", "example_cn": "销售数据看板一眼就能看清本月的业绩表现。", "tip": "dash（猛冲）+ board（板）= 一眼掌握全局的板 → 仪表盘/数据看板；职场高频 software dashboard", "date_added": "2026-12-12", "lang": "en"},
+  {"word": "guideline", "phonetic": "/ˈɡaɪdlaɪn/", "meaning": "指导方针、准则、行动指南", "example": "Please follow the company guidelines when submitting expenses.", "example_cn": "报销时请遵守公司的相关准则。", "tip": "guide（引导）+ line（线）= 给你画一条引导线 → 准则；常用 follow the guidelines", "date_added": "2026-12-12", "lang": "en"},
+  {"word": "recruitment", "phonetic": "/rɪˈkruːtmənt/", "meaning": "招聘、招募（新员工）", "example": "Our recruitment process includes two rounds of interviews.", "example_cn": "我们的招聘流程包括两轮面试。", "tip": "re（再）+ cruit（生长）= 不断补充新鲜血液 → 招聘；动词为 recruit", "date_added": "2026-12-12", "lang": "en"},
+  {"word": "tissue", "phonetic": "/ˈtɪʃuː/", "meaning": "纸巾；薄纸；（生物的）组织", "example": "Could you pass me a tissue? I have a runny nose.", "example_cn": "能递我一张纸巾吗？我流鼻涕了。", "tip": "生活义\"纸巾\"（tissue paper），生物义\"组织\"（muscle tissue）；一词双义", "date_added": "2026-12-12", "lang": "en"},
+  {"word": "chopsticks", "phonetic": "/ˈtʃɒpstɪks/", "meaning": "筷子", "example": "She learned to use chopsticks during her trip to China.", "example_cn": "她在中国旅行时学会了用筷子。", "tip": "chop（砍）+ sticks（棍）= 两根小棍 → 筷子；注意只用复数形式 a pair of chopsticks", "date_added": "2026-12-12", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
