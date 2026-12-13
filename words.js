@@ -1,5 +1,6 @@
-// 英语词库（898词）
+// 英语词库（903词）
 var EMBEDDED_EN = [
+
 
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
@@ -899,7 +900,12 @@ var EMBEDDED_EN = [
   {"word": "guideline", "phonetic": "/ˈɡaɪdlaɪn/", "meaning": "指导方针、准则、行动指南", "example": "Please follow the company guidelines when submitting expenses.", "example_cn": "报销时请遵守公司的相关准则。", "tip": "guide（引导）+ line（线）= 给你画一条引导线 → 准则；常用 follow the guidelines", "date_added": "2026-12-12", "lang": "en"},
   {"word": "recruitment", "phonetic": "/rɪˈkruːtmənt/", "meaning": "招聘、招募（新员工）", "example": "Our recruitment process includes two rounds of interviews.", "example_cn": "我们的招聘流程包括两轮面试。", "tip": "re（再）+ cruit（生长）= 不断补充新鲜血液 → 招聘；动词为 recruit", "date_added": "2026-12-12", "lang": "en"},
   {"word": "tissue", "phonetic": "/ˈtɪʃuː/", "meaning": "纸巾；薄纸；（生物的）组织", "example": "Could you pass me a tissue? I have a runny nose.", "example_cn": "能递我一张纸巾吗？我流鼻涕了。", "tip": "生活义\"纸巾\"（tissue paper），生物义\"组织\"（muscle tissue）；一词双义", "date_added": "2026-12-12", "lang": "en"},
-  {"word": "chopsticks", "phonetic": "/ˈtʃɒpstɪks/", "meaning": "筷子", "example": "She learned to use chopsticks during her trip to China.", "example_cn": "她在中国旅行时学会了用筷子。", "tip": "chop（砍）+ sticks（棍）= 两根小棍 → 筷子；注意只用复数形式 a pair of chopsticks", "date_added": "2026-12-12", "lang": "en"}
+  {"word": "chopsticks", "phonetic": "/ˈtʃɒpstɪks/", "meaning": "筷子", "example": "She learned to use chopsticks during her trip to China.", "example_cn": "她在中国旅行时学会了用筷子。", "tip": "chop（砍）+ sticks（棍）= 两根小棍 → 筷子；注意只用复数形式 a pair of chopsticks", "date_added": "2026-12-12", "lang": "en"},
+  {"word": "target", "phonetic": "/ˈtɑːrɡɪt/", "meaning": "目标、指标；靶子", "example": "Our team set a sales target of one million dollars this quarter.", "example_cn": "我们团队本季度定下了一百万美元的销售目标。", "tip": "本是射箭的\"靶子\"→ 引申为\"目标\"；职场高频 meet/hit a target（达成目标）", "date_added": "2026-12-13", "lang": "en"},
+  {"word": "progress", "phonetic": "/ˈprɑːɡres/", "meaning": "进展、进步", "example": "We are making good progress on the new project.", "example_cn": "我们在新项目上进展顺利。", "tip": "pro（向前）+ gress（走）= 向前走 = 进步；固定搭配 make progress（progress 不可数，不加 a）", "date_added": "2026-12-13", "lang": "en"},
+  {"word": "agreement", "phonetic": "/əˈɡriːmənt/", "meaning": "协议、协定；同意、意见一致", "example": "After a long discussion, we finally reached an agreement.", "example_cn": "经过长时间讨论，我们终于达成了一致。", "tip": "agree（同意）+ ment（名词后缀）= 协议；常用 reach/come to an agreement（达成协议）", "date_added": "2026-12-13", "lang": "en"},
+  {"word": "mirror", "phonetic": "/ˈmɪrər/", "meaning": "镜子；反映、如实映照", "example": "She looked in the mirror before leaving the house.", "example_cn": "她出门前照了照镜子。", "tip": "生活义\"镜子\"，引申义\"如实反映\"（The results mirror our concerns）；一词双义", "date_added": "2026-12-13", "lang": "en"},
+  {"word": "shower", "phonetic": "/ˈʃaʊər/", "meaning": "淋浴、洗澡；一阵", "example": "I take a shower every morning before going to work.", "example_cn": "我每天早上上班前洗个澡。", "tip": "固定搭配 take a shower（洗澡）；还可指\"一阵\"（a shower of rain）", "date_added": "2026-12-13", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
