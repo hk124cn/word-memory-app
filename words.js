@@ -7203,6 +7203,61 @@ var EMBEDDED_JA = [
   "tip": "書（文件）+ 留（留下记录）= 有据可查的邮寄 = 挂号信。寄合同、证件等重要文件用「書留で」，丢了能查。",
   "date_added": "2026-12-12",
   "lang": "ja"
+},
+{
+  "word": "銀行",
+  "reading": "ぎんこう",
+  "romaji": "ginkō",
+  "meaning": "银行",
+  "example": "近くに銀行はありますか。",
+  "example_cn": "附近有银行吗？",
+  "tip": "銀行（银行）+ 員（员）= 銀行員（银行职员）。出差取现第一步：先找「銀行」或「ATM」",
+  "date_added": "2026-12-13",
+  "lang": "ja"
+},
+{
+  "word": "ATM",
+  "reading": "エーティーエム",
+  "romaji": "ētīemu",
+  "meaning": "自动取款机",
+  "example": "ATMで現金を引き出したいです。",
+  "example_cn": "我想在 ATM 上取点现金。",
+  "tip": "外来语，日语读作「エーティーエム」。日本很多 ATM 支持国际卡，认准机身写着「ATM」的机器",
+  "date_added": "2026-12-13",
+  "lang": "ja"
+},
+{
+  "word": "引き出し",
+  "reading": "ひきだし",
+  "romaji": "hikidashi",
+  "meaning": "取款；抽屉",
+  "example": "ATMでお金を引き出します。",
+  "example_cn": "在 ATM 上取钱。",
+  "tip": "引（拉）+ 出す（拿出）= 把钱「拉出来」= 取款；日常也指桌子的「抽屉」，一词两义",
+  "date_added": "2026-12-13",
+  "lang": "ja"
+},
+{
+  "word": "紙幣",
+  "reading": "しへい",
+  "romaji": "shihei",
+  "meaning": "纸币",
+  "example": "紙幣は千円札が多いです。",
+  "example_cn": "纸币里一千日元的最常见。",
+  "tip": "紙（纸）+ 幣（货币）= 纸做的钱 = 纸币；和下面的「硬貨」（硬币）成对记",
+  "date_added": "2026-12-13",
+  "lang": "ja"
+},
+{
+  "word": "硬貨",
+  "reading": "こうか",
+  "romaji": "kōka",
+  "meaning": "硬币",
+  "example": "硬貨が足りません。",
+  "example_cn": "硬币不够了。",
+  "tip": "硬（坚硬）+ 貨（货币）= 硬的钱 = 硬币。日本常见 500/100/50/10/5/1 日元六种硬币",
+  "date_added": "2026-12-13",
+  "lang": "ja"
 }
 ];
 
