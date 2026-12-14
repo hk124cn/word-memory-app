@@ -1,5 +1,6 @@
-// 英语词库（903词）
+// 英语词库（908词）
 var EMBEDDED_EN = [
+
 
 
 
@@ -905,7 +906,12 @@ var EMBEDDED_EN = [
   {"word": "progress", "phonetic": "/ˈprɑːɡres/", "meaning": "进展、进步", "example": "We are making good progress on the new project.", "example_cn": "我们在新项目上进展顺利。", "tip": "pro（向前）+ gress（走）= 向前走 = 进步；固定搭配 make progress（progress 不可数，不加 a）", "date_added": "2026-12-13", "lang": "en"},
   {"word": "agreement", "phonetic": "/əˈɡriːmənt/", "meaning": "协议、协定；同意、意见一致", "example": "After a long discussion, we finally reached an agreement.", "example_cn": "经过长时间讨论，我们终于达成了一致。", "tip": "agree（同意）+ ment（名词后缀）= 协议；常用 reach/come to an agreement（达成协议）", "date_added": "2026-12-13", "lang": "en"},
   {"word": "mirror", "phonetic": "/ˈmɪrər/", "meaning": "镜子；反映、如实映照", "example": "She looked in the mirror before leaving the house.", "example_cn": "她出门前照了照镜子。", "tip": "生活义\"镜子\"，引申义\"如实反映\"（The results mirror our concerns）；一词双义", "date_added": "2026-12-13", "lang": "en"},
-  {"word": "shower", "phonetic": "/ˈʃaʊər/", "meaning": "淋浴、洗澡；一阵", "example": "I take a shower every morning before going to work.", "example_cn": "我每天早上上班前洗个澡。", "tip": "固定搭配 take a shower（洗澡）；还可指\"一阵\"（a shower of rain）", "date_added": "2026-12-13", "lang": "en"}
+  {"word": "shower", "phonetic": "/ˈʃaʊər/", "meaning": "淋浴、洗澡；一阵", "example": "I take a shower every morning before going to work.", "example_cn": "我每天早上上班前洗个澡。", "tip": "固定搭配 take a shower（洗澡）；还可指\"一阵\"（a shower of rain）", "date_added": "2026-12-13", "lang": "en"},
+  {"word": "interest", "phonetic": "/ˈɪntrəst/", "meaning": "兴趣；利息；利益、利害关系", "example": "Learning a new language takes time and genuine interest.", "example_cn": "学一门新语言需要时间和真正的兴趣。", "tip": "一词多义：interest（兴趣）、银行 interest（利息）、公司 interest（股份/利益）；形容词 interested 搭配 be interested in（对…感兴趣）", "date_added": "2026-12-14", "lang": "en"},
+  {"word": "training", "phonetic": "/ˈtreɪnɪŋ/", "meaning": "培训、训练", "example": "All new employees must complete safety training in their first week.", "example_cn": "所有新员工必须在第一周完成安全培训。", "tip": "train（训练）+ ing = 培训；常用 on-the-job training（在职培训）、training session（培训会）", "date_added": "2026-12-14", "lang": "en"},
+  {"word": "partner", "phonetic": "/ˈpɑːrtnər/", "meaning": "伙伴、合伙人；配偶", "example": "We are looking for a reliable business partner in Asia.", "example_cn": "我们在亚洲寻找一位可靠的商业伙伴。", "tip": "part（部分）+ ner = 一起分担的人 = 伙伴；business partner（商业伙伴）、life partner（人生伴侣）", "date_added": "2026-12-14", "lang": "en"},
+  {"word": "refrigerator", "phonetic": "/rɪˈfrɪdʒəreɪtər/", "meaning": "冰箱（正式说法，口语常用 fridge）", "example": "Put the milk back in the refrigerator before it spoils.", "example_cn": "趁牛奶没变质，把它放回冰箱。", "tip": "refrigerate（冷藏）+ or = 冰箱；口语缩写 fridge /frɪdʒ/，拼写时少了中间的音节", "date_added": "2026-12-14", "lang": "en"},
+  {"word": "garden", "phonetic": "/ˈɡɑːrdn/", "meaning": "花园、庭院；做园艺", "example": "They grow tomatoes and roses in their small garden.", "example_cn": "他们在小花园里种西红柿和玫瑰。", "tip": "既是名词「花园」，也可作动词「做园艺」（She loves to garden）；gardener 是园丁", "date_added": "2026-12-14", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
