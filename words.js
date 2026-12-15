@@ -1,5 +1,6 @@
-// 英语词库（908词）
+// 英语词库（913词）
 var EMBEDDED_EN = [
+
 
 
 
@@ -911,7 +912,12 @@ var EMBEDDED_EN = [
   {"word": "training", "phonetic": "/ˈtreɪnɪŋ/", "meaning": "培训、训练", "example": "All new employees must complete safety training in their first week.", "example_cn": "所有新员工必须在第一周完成安全培训。", "tip": "train（训练）+ ing = 培训；常用 on-the-job training（在职培训）、training session（培训会）", "date_added": "2026-12-14", "lang": "en"},
   {"word": "partner", "phonetic": "/ˈpɑːrtnər/", "meaning": "伙伴、合伙人；配偶", "example": "We are looking for a reliable business partner in Asia.", "example_cn": "我们在亚洲寻找一位可靠的商业伙伴。", "tip": "part（部分）+ ner = 一起分担的人 = 伙伴；business partner（商业伙伴）、life partner（人生伴侣）", "date_added": "2026-12-14", "lang": "en"},
   {"word": "refrigerator", "phonetic": "/rɪˈfrɪdʒəreɪtər/", "meaning": "冰箱（正式说法，口语常用 fridge）", "example": "Put the milk back in the refrigerator before it spoils.", "example_cn": "趁牛奶没变质，把它放回冰箱。", "tip": "refrigerate（冷藏）+ or = 冰箱；口语缩写 fridge /frɪdʒ/，拼写时少了中间的音节", "date_added": "2026-12-14", "lang": "en"},
-  {"word": "garden", "phonetic": "/ˈɡɑːrdn/", "meaning": "花园、庭院；做园艺", "example": "They grow tomatoes and roses in their small garden.", "example_cn": "他们在小花园里种西红柿和玫瑰。", "tip": "既是名词「花园」，也可作动词「做园艺」（She loves to garden）；gardener 是园丁", "date_added": "2026-12-14", "lang": "en"}
+  {"word": "garden", "phonetic": "/ˈɡɑːrdn/", "meaning": "花园、庭院；做园艺", "example": "They grow tomatoes and roses in their small garden.", "example_cn": "他们在小花园里种西红柿和玫瑰。", "tip": "既是名词「花园」，也可作动词「做园艺」（She loves to garden）；gardener 是园丁", "date_added": "2026-12-14", "lang": "en"},
+  {"word": "metric", "phonetic": "/ˈmetrɪk/", "meaning": "指标、度量标准；度量的", "example": "We track key performance metrics every quarter to measure progress.", "example_cn": "我们每季度跟踪关键绩效指标来衡量进展。", "tip": "meter（计量）+ ic = 用来衡量的 = 指标；常用 key performance metric（关键绩效指标），复数 metrics 指「各项指标」", "date_added": "2026-12-15", "lang": "en"},
+  {"word": "pricing", "phonetic": "/ˈpraɪsɪŋ/", "meaning": "定价、价格策略", "example": "Our pricing strategy needs to be more competitive in this market.", "example_cn": "我们的定价策略在这个市场上需要更有竞争力。", "tip": "price（价格）+ ing = 定价这件事；搭配 pricing strategy（定价策略）、pricing model（定价模型）", "date_added": "2026-12-15", "lang": "en"},
+  {"word": "principal", "phonetic": "/ˈprɪnsəpl/", "meaning": "本金；主要的；校长", "example": "The principal and interest are due at the end of the year.", "example_cn": "本金和利息将在年底到期偿还。", "tip": "一词多义：principal（本金 / 校长 / 主要的）；别和 principle（原则）混淆——记「princiPal 里有个 pal（伙伴）当校长」", "date_added": "2026-12-15", "lang": "en"},
+  {"word": "lawn", "phonetic": "/lɔːn/", "meaning": "草坪、草地", "example": "He mows the lawn every Saturday morning.", "example_cn": "他每周六早上修剪草坪。", "tip": "lawn mower = 割草机；谐音「拢」——把草拢平铺好就是草坪", "date_added": "2026-12-15", "lang": "en"},
+  {"word": "tap", "phonetic": "/tæp/", "meaning": "水龙头；轻拍、轻敲；开发、利用", "example": "Please turn off the tap to save water.", "example_cn": "请关掉水龙头以节约用水。", "tip": "一词多义：turn off the tap（关水龙头）、tap on the shoulder（轻拍肩膀）、tap into a new market（开拓新市场）", "date_added": "2026-12-15", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
