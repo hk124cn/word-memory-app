@@ -7325,6 +7325,61 @@ var EMBEDDED_JA = [
   "tip": "日本「医薬分業」：医生开「処方箋」，患者拿它去「薬局」配药，看病和拿药分两处。",
   "date_added": "2026-12-14",
   "lang": "ja"
+},
+{
+  "word": "リクライニング",
+  "reading": "りくらいにんぐ",
+  "romaji": "rikurainingu",
+  "meaning": "座椅后仰、靠背调节",
+  "example": "シートをリクライニングしてもよろしいですか。",
+  "example_cn": "可以把座椅调后仰吗？",
+  "tip": "reclining 的外来语。座位扶手上的「リクライニング」按钮就是调靠背的，长途飞行调一下更舒服",
+  "date_added": "2026-12-15",
+  "lang": "ja"
+},
+{
+  "word": "テーブル",
+  "reading": "てーぶる",
+  "romaji": "tēburu",
+  "meaning": "小桌板、桌子",
+  "example": "テーブルを下ろしてください。",
+  "example_cn": "请放下小桌板。",
+  "tip": "table 的外来语。机上是「テーブルを下ろす／上げる」（放下／收起小桌板），起降时必须收起",
+  "date_added": "2026-12-15",
+  "lang": "ja"
+},
+{
+  "word": "トレイ",
+  "reading": "とれい",
+  "romaji": "torei",
+  "meaning": "餐盘、托盘",
+  "example": "トレイをお願いします。",
+  "example_cn": "请给我一个餐盘。",
+  "tip": "tray 的外来语。空姐送餐后来收会说「トレイをお下げください」= 请收走餐盘",
+  "date_added": "2026-12-15",
+  "lang": "ja"
+},
+{
+  "word": "ドリンク",
+  "reading": "どりんく",
+  "romaji": "dorinku",
+  "meaning": "饮料、饮品",
+  "example": "ドリンクを一杯お願いします。",
+  "example_cn": "请给我一杯饮料。",
+  "tip": "drink 的外来语。机上常问「ドリンクは何がよろしいですか」= 您要什么饮料？回「コーヒーをお願いします」即可",
+  "date_added": "2026-12-15",
+  "lang": "ja"
+},
+{
+  "word": "ヘッドホン",
+  "reading": "へっどほん",
+  "romaji": "heddohon",
+  "meaning": "耳机、头戴式耳机",
+  "example": "ヘッドホンが見つかりません。",
+  "example_cn": "我找不到耳机了。",
+  "tip": "headphone 的外来语。座位口袋里的「ヘッドホン」用来听机上娱乐；区别「イヤホン」是入耳式耳机",
+  "date_added": "2026-12-15",
+  "lang": "ja"
 }
 ];
 
