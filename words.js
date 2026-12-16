@@ -1,10 +1,5 @@
-// 英语词库（913词）
+// 英语词库（918词）
 var EMBEDDED_EN = [
-
-
-
-
-
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
   {"word": "concise", "phonetic": "/kənˈsaɪs/", "meaning": "简明的、简洁的", "example": "Please keep your report concise and to the point.", "example_cn": "请让你的报告简洁明了、切中要点。", "tip": "con（完全）+ cise（切）= 把多余的都切掉 = 简洁", "date_added": "2026-06-06", "lang": "en"},
   {"word": "leverage", "phonetic": "/ˈlevərɪdʒ/", "meaning": "利用、借助；杠杆", "example": "We can leverage social media to grow our brand.", "example_cn": "我们可以利用社交媒体来扩大品牌影响力。", "tip": "lever（杠杆）+ age = 用杠杆原理撬动资源", "date_added": "2026-06-06", "lang": "en"},
@@ -917,7 +912,12 @@ var EMBEDDED_EN = [
   {"word": "pricing", "phonetic": "/ˈpraɪsɪŋ/", "meaning": "定价、价格策略", "example": "Our pricing strategy needs to be more competitive in this market.", "example_cn": "我们的定价策略在这个市场上需要更有竞争力。", "tip": "price（价格）+ ing = 定价这件事；搭配 pricing strategy（定价策略）、pricing model（定价模型）", "date_added": "2026-12-15", "lang": "en"},
   {"word": "principal", "phonetic": "/ˈprɪnsəpl/", "meaning": "本金；主要的；校长", "example": "The principal and interest are due at the end of the year.", "example_cn": "本金和利息将在年底到期偿还。", "tip": "一词多义：principal（本金 / 校长 / 主要的）；别和 principle（原则）混淆——记「princiPal 里有个 pal（伙伴）当校长」", "date_added": "2026-12-15", "lang": "en"},
   {"word": "lawn", "phonetic": "/lɔːn/", "meaning": "草坪、草地", "example": "He mows the lawn every Saturday morning.", "example_cn": "他每周六早上修剪草坪。", "tip": "lawn mower = 割草机；谐音「拢」——把草拢平铺好就是草坪", "date_added": "2026-12-15", "lang": "en"},
-  {"word": "tap", "phonetic": "/tæp/", "meaning": "水龙头；轻拍、轻敲；开发、利用", "example": "Please turn off the tap to save water.", "example_cn": "请关掉水龙头以节约用水。", "tip": "一词多义：turn off the tap（关水龙头）、tap on the shoulder（轻拍肩膀）、tap into a new market（开拓新市场）", "date_added": "2026-12-15", "lang": "en"}
+  {"word": "tap", "phonetic": "/tæp/", "meaning": "水龙头；轻拍、轻敲；开发、利用", "example": "Please turn off the tap to save water.", "example_cn": "请关掉水龙头以节约用水。", "tip": "一词多义：turn off the tap（关水龙头）、tap on the shoulder（轻拍肩膀）、tap into a new market（开拓新市场）", "date_added": "2026-12-15", "lang": "en"},
+  {"word": "manager", "phonetic": "/ˈmænɪdʒər/", "meaning": "经理、管理者；负责人", "example": "Our manager will review the proposal before Friday.", "example_cn": "我们的经理会在星期五之前审阅这份提案。", "tip": "manage（管理）+ er（人）= 做管理的人；中间是 mana，别写成 manger（马槽）", "date_added": "2026-12-16", "lang": "en"},
+  {"word": "office", "phonetic": "/ˈɑːfɪs/", "meaning": "办公室；办事处；公职", "example": "She works from the office on Mondays and Fridays.", "example_cn": "她每周一和周五在办公室上班。", "tip": "o + ffi + ce；常用搭配 office hours（办公时间）、the office（职场/公司），注意前面常加 the", "date_added": "2026-12-16", "lang": "en"},
+  {"word": "offboard", "phonetic": "/ˌɔːfˈbɔːrd/", "meaning": "使离职；办理离职手续", "example": "We need to offboard the departing employee and recover his laptop.", "example_cn": "我们需要为离职员工办理手续并收回他的笔记本电脑。", "tip": "off（离开）+ board（登机/上船）= 下船、离开团队；与 onboard（入职/上车）正好相反", "date_added": "2026-12-16", "lang": "en"},
+  {"word": "bathtub", "phonetic": "/ˈbæθtʌb/", "meaning": "浴缸、澡盆", "example": "The children are playing with toy boats in the bathtub.", "example_cn": "孩子们正在浴缸里玩玩具船。", "tip": "bath（洗澡）+ tub（盆）= 洗澡用的盆；口语也常说 tub", "date_added": "2026-12-16", "lang": "en"},
+  {"word": "toilet", "phonetic": "/ˈtɔɪlət/", "meaning": "厕所；马桶；抽水马桶", "example": "Could you tell me where the nearest toilet is?", "example_cn": "你能告诉我最近的洗手间在哪里吗？", "tip": "toilet paper = 卫生纸；公共场所有些标识写 WC（water closet），也是洗手间的意思", "date_added": "2026-12-16", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
@@ -7470,5 +7470,8 @@ var EMBEDDED_KIDS = [
   {"word":"no","phonetic":"/nəʊ/","meaning":"adj./adv./int. 不；没有；不是（表示否定）","example":"I have no pet.","example_cn":"我没有宠物。","tip":"no 是不、没有，和 yes 正好相反。两个字母 n 和 o，读 /nəʊ/ 像「诺」。I have no pet 就是我没有宠物。别和 now（现在）混哦！","date_added":"2026-12-14","lang":"kids","grade":"一下","unit":"Unit 1 Feelings"},
   {"word":"mum","phonetic":"/mʌm/","meaning":"n. 妈妈；母亲","example":"I love my mum.","example_cn":"我爱我的妈妈。","tip":"mum 是妈妈，读 /mʌm/ 像「妈姆」。英式写 mum，美式写 mom。I love my mum 就是我爱妈妈，和 dad（爸爸）是一对！","date_added":"2026-12-15","lang":"kids","grade":"一下","unit":"Unit 1 Feelings"},
   {"word":"hungry","phonetic":"/ˈhʌŋɡri/","meaning":"adj. 饿的；饥饿的","example":"I am hungry.","example_cn":"我饿了。","tip":"hungry 是饿，肚子咕咕叫时就 hungry。读 /ˈhʌŋɡri/，ng 发鼻音「嗯」。I am hungry 就是我饿了，吃饱了说 I am full。","date_added":"2026-12-15","lang":"kids","grade":"一下","unit":"Unit 1 Feelings"},
-  {"word":"he","phonetic":"/hiː/","meaning":"pron. 他（指男孩子或男人）","example":"He is happy.","example_cn":"他很开心。","tip":"he 是他，专指男孩子。读 /hiː/，长音，嘴巴咧开像微笑。它和 she（她）是一对：男孩 he，女孩 she。He is happy 就是他很开心。","date_added":"2026-12-15","lang":"kids","grade":"一下","unit":"Unit 1 Feelings"}
+  {"word":"he","phonetic":"/hiː/","meaning":"pron. 他（指男孩子或男人）","example":"He is happy.","example_cn":"他很开心。","tip":"he 是他，专指男孩子。读 /hiː/，长音，嘴巴咧开像微笑。它和 she（她）是一对：男孩 he，女孩 she。He is happy 就是他很开心。","date_added":"2026-12-15","lang":"kids","grade":"一下","unit":"Unit 1 Feelings"},
+  {"word":"tired","phonetic":"/ˈtaɪəd/","meaning":"adj. 累的；疲倦的","example":"I am tired.","example_cn":"我累了。","tip":"tired 是累，跑累了就 tired。读 /ˈtaɪəd/，ty 发「太」。I am tired 就是我累了，和 hungry（饿）一样跟在 I am 后。","date_added":"2026-12-16","lang":"kids","grade":"一下","unit":"Unit 1 Feelings"},
+  {"word":"too","phonetic":"/tuː/","meaning":"adv. 也；太","example":"I am happy, too.","example_cn":"我也很开心。","tip":"too 是「也」，别人说 I am happy，你也开心就说 Me too！它还有「太」的意思，too big 是太大。读 /tuː/，和 two（二）同音。","date_added":"2026-12-16","lang":"kids","grade":"一下","unit":"Unit 1 Feelings"},
+  {"word":"sad","phonetic":"/sæd/","meaning":"adj. 难过的；伤心的","example":"I am sad.","example_cn":"我很难过。","tip":"sad 是难过，玩具坏了会 sad。读 /sæd/，嘴巴张大发「æ」。它和 happy（开心）正好相反，I am sad 就是我很难过。","date_added":"2026-12-16","lang":"kids","grade":"一下","unit":"Unit 1 Feelings"}
 ];
