@@ -1,5 +1,6 @@
-// 英语词库（918词）
+// 英语词库（923词）
 var EMBEDDED_EN = [
+
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
   {"word": "concise", "phonetic": "/kənˈsaɪs/", "meaning": "简明的、简洁的", "example": "Please keep your report concise and to the point.", "example_cn": "请让你的报告简洁明了、切中要点。", "tip": "con（完全）+ cise（切）= 把多余的都切掉 = 简洁", "date_added": "2026-06-06", "lang": "en"},
   {"word": "leverage", "phonetic": "/ˈlevərɪdʒ/", "meaning": "利用、借助；杠杆", "example": "We can leverage social media to grow our brand.", "example_cn": "我们可以利用社交媒体来扩大品牌影响力。", "tip": "lever（杠杆）+ age = 用杠杆原理撬动资源", "date_added": "2026-06-06", "lang": "en"},
@@ -917,7 +918,12 @@ var EMBEDDED_EN = [
   {"word": "office", "phonetic": "/ˈɑːfɪs/", "meaning": "办公室；办事处；公职", "example": "She works from the office on Mondays and Fridays.", "example_cn": "她每周一和周五在办公室上班。", "tip": "o + ffi + ce；常用搭配 office hours（办公时间）、the office（职场/公司），注意前面常加 the", "date_added": "2026-12-16", "lang": "en"},
   {"word": "offboard", "phonetic": "/ˌɔːfˈbɔːrd/", "meaning": "使离职；办理离职手续", "example": "We need to offboard the departing employee and recover his laptop.", "example_cn": "我们需要为离职员工办理手续并收回他的笔记本电脑。", "tip": "off（离开）+ board（登机/上船）= 下船、离开团队；与 onboard（入职/上车）正好相反", "date_added": "2026-12-16", "lang": "en"},
   {"word": "bathtub", "phonetic": "/ˈbæθtʌb/", "meaning": "浴缸、澡盆", "example": "The children are playing with toy boats in the bathtub.", "example_cn": "孩子们正在浴缸里玩玩具船。", "tip": "bath（洗澡）+ tub（盆）= 洗澡用的盆；口语也常说 tub", "date_added": "2026-12-16", "lang": "en"},
-  {"word": "toilet", "phonetic": "/ˈtɔɪlət/", "meaning": "厕所；马桶；抽水马桶", "example": "Could you tell me where the nearest toilet is?", "example_cn": "你能告诉我最近的洗手间在哪里吗？", "tip": "toilet paper = 卫生纸；公共场所有些标识写 WC（water closet），也是洗手间的意思", "date_added": "2026-12-16", "lang": "en"}
+  {"word": "toilet", "phonetic": "/ˈtɔɪlət/", "meaning": "厕所；马桶；抽水马桶", "example": "Could you tell me where the nearest toilet is?", "example_cn": "你能告诉我最近的洗手间在哪里吗？", "tip": "toilet paper = 卫生纸；公共场所有些标识写 WC（water closet），也是洗手间的意思", "date_added": "2026-12-16", "lang": "en"},
+  {"word": "laptop", "phonetic": "/ˈlæptɑːp/", "meaning": "笔记本电脑；膝上型电脑", "example": "I take my laptop to every meeting so I can take notes.", "example_cn": "我每次开会都带着笔记本电脑，方便记笔记。", "tip": "lap（大腿）+ top（上面）= 放在腿上就能用的电脑；台式机叫 desktop", "date_added": "2026-12-17", "lang": "en"},
+  {"word": "clipboard", "phonetic": "/ˈklɪpbɔːrd/", "meaning": "剪贴板；写字板（夹纸板的那种）", "example": "Please attach the signed form to the clipboard.", "example_cn": "请把签好字的表格夹到写字板上。", "tip": "clip（夹子）+ board（板）= 夹纸的板；电脑里复制粘贴用的\"剪贴板\"也是这个词", "date_added": "2026-12-17", "lang": "en"},
+  {"word": "soap", "phonetic": "/soʊp/", "meaning": "肥皂；皂液", "example": "Wash your hands with soap before you eat.", "example_cn": "吃饭前用肥皂洗手。", "tip": "a bar of soap = 一块肥皂；soap opera（肥皂剧）源于早年肥皂厂商赞助的广播剧", "date_added": "2026-12-17", "lang": "en"},
+  {"word": "staircase", "phonetic": "/ˈsteərkeɪs/", "meaning": "楼梯（一整段台阶及扶手）", "example": "The staircase was too steep for the elderly man.", "example_cn": "这段楼梯对老人来说太陡了。", "tip": "stair（台阶）+ case（一段/一套）= 一整段楼梯；stairs 泛指楼梯，staircase 强调整体结构", "date_added": "2026-12-17", "lang": "en"},
+  {"word": "floor", "phonetic": "/flɔːr/", "meaning": "地板；楼层；（动词）使震惊、使不知所措", "example": "Our office is on the third floor.", "example_cn": "我们的办公室在三楼。", "tip": "英式\"一楼\"是 ground floor，美式是 first floor；动词义如 The news floored me（这消息让我惊呆了）", "date_added": "2026-12-17", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
