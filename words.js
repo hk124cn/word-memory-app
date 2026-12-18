@@ -1,5 +1,6 @@
-// 英语词库（923词）
+// 英语词库（928词）
 var EMBEDDED_EN = [
+
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
   {"word": "concise", "phonetic": "/kənˈsaɪs/", "meaning": "简明的、简洁的", "example": "Please keep your report concise and to the point.", "example_cn": "请让你的报告简洁明了、切中要点。", "tip": "con（完全）+ cise（切）= 把多余的都切掉 = 简洁", "date_added": "2026-06-06", "lang": "en"},
@@ -923,7 +924,12 @@ var EMBEDDED_EN = [
   {"word": "clipboard", "phonetic": "/ˈklɪpbɔːrd/", "meaning": "剪贴板；写字板（夹纸板的那种）", "example": "Please attach the signed form to the clipboard.", "example_cn": "请把签好字的表格夹到写字板上。", "tip": "clip（夹子）+ board（板）= 夹纸的板；电脑里复制粘贴用的\"剪贴板\"也是这个词", "date_added": "2026-12-17", "lang": "en"},
   {"word": "soap", "phonetic": "/soʊp/", "meaning": "肥皂；皂液", "example": "Wash your hands with soap before you eat.", "example_cn": "吃饭前用肥皂洗手。", "tip": "a bar of soap = 一块肥皂；soap opera（肥皂剧）源于早年肥皂厂商赞助的广播剧", "date_added": "2026-12-17", "lang": "en"},
   {"word": "staircase", "phonetic": "/ˈsteərkeɪs/", "meaning": "楼梯（一整段台阶及扶手）", "example": "The staircase was too steep for the elderly man.", "example_cn": "这段楼梯对老人来说太陡了。", "tip": "stair（台阶）+ case（一段/一套）= 一整段楼梯；stairs 泛指楼梯，staircase 强调整体结构", "date_added": "2026-12-17", "lang": "en"},
-  {"word": "floor", "phonetic": "/flɔːr/", "meaning": "地板；楼层；（动词）使震惊、使不知所措", "example": "Our office is on the third floor.", "example_cn": "我们的办公室在三楼。", "tip": "英式\"一楼\"是 ground floor，美式是 first floor；动词义如 The news floored me（这消息让我惊呆了）", "date_added": "2026-12-17", "lang": "en"}
+  {"word": "floor", "phonetic": "/flɔːr/", "meaning": "地板；楼层；（动词）使震惊、使不知所措", "example": "Our office is on the third floor.", "example_cn": "我们的办公室在三楼。", "tip": "英式\"一楼\"是 ground floor，美式是 first floor；动词义如 The news floored me（这消息让我惊呆了）", "date_added": "2026-12-17", "lang": "en"},
+  {"word": "monitor", "phonetic": "/ˈmɒnɪtər/", "meaning": "显示器；监控、监测；班长", "example": "Please connect the monitor to the laptop before the meeting.", "example_cn": "开会前请把显示器连到笔记本电脑上。", "tip": "本义\"监督员/班长\"→ 引申为\"显示器\"（盯着看的屏幕）和\"监控\"；词根 mon（警告/提醒）与 admonish 同源", "date_added": "2026-12-18", "lang": "en"},
+  {"word": "planner", "phonetic": "/ˈplænər/", "meaning": "计划本、日程本；规划师", "example": "I write all my appointments in a daily planner.", "example_cn": "我把所有日程都记在每日计划本上。", "tip": "plan（计划）+ er = 用来做计划的人或本子；urban planner 指城市规划师", "date_added": "2026-12-18", "lang": "en"},
+  {"word": "comb", "phonetic": "/koʊm/", "meaning": "梳子；梳理；仔细搜查", "example": "She ran a comb through her hair before the interview.", "example_cn": "面试前她用梳子梳了梳头发。", "tip": "名词是\"梳子\"，动词 comb through 表示\"仔细搜查/翻遍\"，如 comb through emails 翻遍邮件", "date_added": "2026-12-18", "lang": "en"},
+  {"word": "belt", "phonetic": "/belt/", "meaning": "腰带、皮带；地带；系安全带", "example": "Fasten your seat belt before the plane takes off.", "example_cn": "飞机起飞前请系好安全带。", "tip": "tighten your belt = 勒紧裤腰带（省钱度日）；conveyor belt = 传送带；green belt = 绿化带", "date_added": "2026-12-18", "lang": "en"},
+  {"word": "glass", "phonetic": "/ɡlæs/", "meaning": "玻璃杯；玻璃；镜片（glasses 眼镜）", "example": "Could I have a glass of water, please?", "example_cn": "能给我一杯水吗？", "tip": "a glass of water 一杯水；glass ceiling 玻璃天花板（职场隐性晋升障碍）；glasses 作\"眼镜\"永远用复数", "date_added": "2026-12-18", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
