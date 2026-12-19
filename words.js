@@ -1,5 +1,6 @@
-// 英语词库（928词）
+// 英语词库（933词）
 var EMBEDDED_EN = [
+
 
 
   {"word": "proactive", "phonetic": "/proʊˈæktɪv/", "meaning": "主动的、抢先的", "example": "You need to be proactive in solving problems at work.", "example_cn": "你需要在工作中主动解决问题。", "tip": "pro（向前）+ active（积极的）= 主动出击", "date_added": "2026-06-06", "lang": "en"},
@@ -929,7 +930,12 @@ var EMBEDDED_EN = [
   {"word": "planner", "phonetic": "/ˈplænər/", "meaning": "计划本、日程本；规划师", "example": "I write all my appointments in a daily planner.", "example_cn": "我把所有日程都记在每日计划本上。", "tip": "plan（计划）+ er = 用来做计划的人或本子；urban planner 指城市规划师", "date_added": "2026-12-18", "lang": "en"},
   {"word": "comb", "phonetic": "/koʊm/", "meaning": "梳子；梳理；仔细搜查", "example": "She ran a comb through her hair before the interview.", "example_cn": "面试前她用梳子梳了梳头发。", "tip": "名词是\"梳子\"，动词 comb through 表示\"仔细搜查/翻遍\"，如 comb through emails 翻遍邮件", "date_added": "2026-12-18", "lang": "en"},
   {"word": "belt", "phonetic": "/belt/", "meaning": "腰带、皮带；地带；系安全带", "example": "Fasten your seat belt before the plane takes off.", "example_cn": "飞机起飞前请系好安全带。", "tip": "tighten your belt = 勒紧裤腰带（省钱度日）；conveyor belt = 传送带；green belt = 绿化带", "date_added": "2026-12-18", "lang": "en"},
-  {"word": "glass", "phonetic": "/ɡlæs/", "meaning": "玻璃杯；玻璃；镜片（glasses 眼镜）", "example": "Could I have a glass of water, please?", "example_cn": "能给我一杯水吗？", "tip": "a glass of water 一杯水；glass ceiling 玻璃天花板（职场隐性晋升障碍）；glasses 作\"眼镜\"永远用复数", "date_added": "2026-12-18", "lang": "en"}
+  {"word": "glass", "phonetic": "/ɡlæs/", "meaning": "玻璃杯；玻璃；镜片（glasses 眼镜）", "example": "Could I have a glass of water, please?", "example_cn": "能给我一杯水吗？", "tip": "a glass of water 一杯水；glass ceiling 玻璃天花板（职场隐性晋升障碍）；glasses 作\"眼镜\"永远用复数", "date_added": "2026-12-18", "lang": "en"},
+  {"word": "responsible", "phonetic": "/rɪˈspɑːnsəbl/", "meaning": "负责的、有责任的；可靠的", "example": "She is responsible for managing the client accounts.", "example_cn": "她负责管理客户账户。", "tip": "名词 responsibility（责任）+ able = 能承担责任的；职场高频搭配 be responsible for（对…负责），比 in charge of 更强调\"担责\"", "date_added": "2026-12-19", "lang": "en"},
+  {"word": "figure", "phonetic": "/ˈfɪɡjər/", "meaning": "数字、数额；人物；身材；认为、弄明白", "example": "It took me a while to figure out how the system works.", "example_cn": "我花了一会儿才弄明白这个系统是怎么运作的。", "tip": "职场王牌短语 figure out = 弄明白/想出；名词义\"数字\"（sales figures 销售数据）和\"人物\"（a key figure 关键人物）也很常见", "date_added": "2026-12-19", "lang": "en"},
+  {"word": "board", "phonetic": "/bɔːrd/", "meaning": "董事会、委员会；木板、黑板；上车/船/飞机", "example": "The board will review the proposal at tomorrow's meeting.", "example_cn": "董事会将在明天的会议上审议这项提案。", "tip": "职场义\"董事会\"（board meeting 董事会）；on board 既是\"在船上/机上\"也表示\"加入团队、达成共识\"", "date_added": "2026-12-19", "lang": "en"},
+  {"word": "spare", "phonetic": "/sper/", "meaning": "多余的、备用的；抽出（时间）；宽恕", "example": "Can you spare a few minutes to help me with this?", "example_cn": "你能抽出几分钟帮我处理这件事吗？", "tip": "生活高频：spare time（业余时间）、spare key（备用钥匙）、spare parts（备件）；spare a moment = 抽空", "date_added": "2026-12-19", "lang": "en"},
+  {"word": "afford", "phonetic": "/əˈfɔːrd/", "meaning": "负担得起、买得起；承担（后果）", "example": "I can't afford to buy a new car this year.", "example_cn": "今年我买不起新车。", "tip": "常与 can/can't 连用：can't afford to do sth = 承担不起做某事的后果；afford 后接名词或不定式，不接 doing", "date_added": "2026-12-19", "lang": "en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
