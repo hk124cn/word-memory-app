@@ -948,6 +948,7 @@ var EMBEDDED_EN = [
 var EMBEDDED_JA = [
 
 
+
 // ===== Day 1: 机场出发 =====
   {"word":"空港","reading":"くうこう","romaji":"kūkō","meaning":"机场","example":"成田空港までどう行きますか。","example_cn":"怎么去成田机场？","tip":"空（天空）+ 港（港口）= 天空的港口，日本常用「空港」而非「空港」","date_added":"2026-06-19","lang":"ja"},
   {"word":"搭乗券","reading":"とうじょうけん","romaji":"tōjōken","meaning":"登机牌","example":"搭乗券をお願いします。","example_cn":"请给我登机牌。","tip":"搭乗（搭乘飞机）+ 券（票）= 飞机票，在柜台说「搭乗券を」就能拿到","date_added":"2026-06-19","lang":"ja"},
@@ -7564,6 +7565,61 @@ var EMBEDDED_JA = [
   "example_cn": "客户会到车站来接我。",
   "tip": "「迎え」读 mukae，来自动词「迎える」=迎接。「迎えに来る」=来接人。商务出差常说「駅まで迎えに行きます」=我去车站接您。",
   "date_added": "2026-12-18",
+  "lang": "ja"
+},
+{
+  "word": "電話",
+  "reading": "でんわ",
+  "romaji": "denwa",
+  "meaning": "电话；打电话",
+  "example": "出張先のホテルに電話をかけます。",
+  "example_cn": "我给出差地的酒店打电话。",
+  "tip": "「電（电）+ 話（话）= 电话」，和中文几乎一样，最好记",
+  "date_added": "2026-12-19",
+  "lang": "ja"
+},
+{
+  "word": "番号",
+  "reading": "ばんごう",
+  "romaji": "bangō",
+  "meaning": "号码、编号",
+  "example": "相手の電話番号を教えてください。",
+  "example_cn": "请告诉我对方的电话号码。",
+  "tip": "「番（顺序）+ 号（号码）」，电话号码、房间号都叫番号",
+  "date_added": "2026-12-19",
+  "lang": "ja"
+},
+{
+  "word": "かける",
+  "reading": "かける",
+  "romaji": "kakeru",
+  "meaning": "拨打（电话）；花费（时间）",
+  "example": "取引先に電話をかけました。",
+  "example_cn": "我给客户打了电话。",
+  "tip": "「電話をかける」是固定搭配=打电话；同词还有\"戴眼镜、花时间\"之意",
+  "date_added": "2026-12-19",
+  "lang": "ja"
+},
+{
+  "word": "取る",
+  "reading": "とる",
+  "romaji": "toru",
+  "meaning": "接（电话）；拿、取",
+  "example": "秘書が電話を取ってくれました。",
+  "example_cn": "秘书帮我接了电话。",
+  "tip": "「電話を取る」=接电话，想象把响铃的话筒\"拿起来\"",
+  "date_added": "2026-12-19",
+  "lang": "ja"
+},
+{
+  "word": "かけ直す",
+  "reading": "かけなおす",
+  "romaji": "kakenaosu",
+  "meaning": "回拨、重新拨打",
+  "example": "さっき繋がらなかったので、あとでかけ直します。",
+  "example_cn": "刚才没接通，我稍后再打过去。",
+  "tip": "「かける（打）+ 直す（重新做）= 重新打 = 回拨」",
+  "date_added": "2026-12-19",
   "lang": "ja"
 }
 ];
