@@ -954,6 +954,7 @@ var EMBEDDED_JA = [
 
 
 
+
 // ===== Day 1: 机场出发 =====
   {"word":"空港","reading":"くうこう","romaji":"kūkō","meaning":"机场","example":"成田空港までどう行きますか。","example_cn":"怎么去成田机场？","tip":"空（天空）+ 港（港口）= 天空的港口，日本常用「空港」而非「空港」","date_added":"2026-06-19","lang":"ja"},
   {"word":"搭乗券","reading":"とうじょうけん","romaji":"tōjōken","meaning":"登机牌","example":"搭乗券をお願いします。","example_cn":"请给我登机牌。","tip":"搭乗（搭乘飞机）+ 券（票）= 飞机票，在柜台说「搭乗券を」就能拿到","date_added":"2026-06-19","lang":"ja"},
@@ -7625,6 +7626,61 @@ var EMBEDDED_JA = [
   "example_cn": "刚才没接通，我稍后再打过去。",
   "tip": "「かける（打）+ 直す（重新做）= 重新打 = 回拨」",
   "date_added": "2026-12-19",
+  "lang": "ja"
+},
+{
+  "word": "印刷",
+  "reading": "いんさつ",
+  "romaji": "insatsu",
+  "meaning": "打印、印刷",
+  "example": "この資料を10部印刷してください。",
+  "example_cn": "请把这份资料打印10份。",
+  "tip": "印（印章）+ 刷（刷子）= 盖章刷印 = 印刷。商务中心说「印刷をお願いします」= 请帮我打印",
+  "date_added": "2026-12-20",
+  "lang": "ja"
+},
+{
+  "word": "部数",
+  "reading": "ぶすう",
+  "romaji": "busū",
+  "meaning": "份数、册数",
+  "example": "部数は何部にしますか。",
+  "example_cn": "要印几份？",
+  "tip": "部（份）+ 数（数量）= 份数。打印时店员必问「何部ですか」，回「〇部お願いします」即可",
+  "date_added": "2026-12-20",
+  "lang": "ja"
+},
+{
+  "word": "原稿",
+  "reading": "げんこう",
+  "romaji": "genkō",
+  "meaning": "原稿、底稿",
+  "example": "原稿はUSBに入れてあります。",
+  "example_cn": "原稿存在U盘里了。",
+  "tip": "原（原本）+ 稿（草稿）= 原始稿件。打印/投稿前先交代「原稿はこちらです」",
+  "date_added": "2026-12-20",
+  "lang": "ja"
+},
+{
+  "word": "スキャン",
+  "reading": "すきゃん",
+  "romaji": "sukyan",
+  "meaning": "扫描",
+  "example": "この書類をスキャンしてメールで送ってください。",
+  "example_cn": "请把这份文件扫描后发邮件给我。",
+  "tip": "scan 的外来语。商务中心常用「スキャンと印刷をお願いします」= 请扫描并打印",
+  "date_added": "2026-12-20",
+  "lang": "ja"
+},
+{
+  "word": "プリンター",
+  "reading": "ぷりんたー",
+  "romaji": "purintā",
+  "meaning": "打印机",
+  "example": "ホテルのビジネスセンターにプリンターがありますか。",
+  "example_cn": "酒店商务中心有打印机吗？",
+  "tip": "printer 的外来语。找打印设备问「プリンターはどこにありますか」；酒店前台/商务中心必备",
+  "date_added": "2026-12-20",
   "lang": "ja"
 }
 ];
