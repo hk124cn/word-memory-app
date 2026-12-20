@@ -1,4 +1,4 @@
-// 英语词库（933词）
+// 英语词库（938词）
 var EMBEDDED_EN = [
 
 
@@ -935,7 +935,12 @@ var EMBEDDED_EN = [
   {"word": "figure", "phonetic": "/ˈfɪɡjər/", "meaning": "数字、数额；人物；身材；认为、弄明白", "example": "It took me a while to figure out how the system works.", "example_cn": "我花了一会儿才弄明白这个系统是怎么运作的。", "tip": "职场王牌短语 figure out = 弄明白/想出；名词义\"数字\"（sales figures 销售数据）和\"人物\"（a key figure 关键人物）也很常见", "date_added": "2026-12-19", "lang": "en"},
   {"word": "board", "phonetic": "/bɔːrd/", "meaning": "董事会、委员会；木板、黑板；上车/船/飞机", "example": "The board will review the proposal at tomorrow's meeting.", "example_cn": "董事会将在明天的会议上审议这项提案。", "tip": "职场义\"董事会\"（board meeting 董事会）；on board 既是\"在船上/机上\"也表示\"加入团队、达成共识\"", "date_added": "2026-12-19", "lang": "en"},
   {"word": "spare", "phonetic": "/sper/", "meaning": "多余的、备用的；抽出（时间）；宽恕", "example": "Can you spare a few minutes to help me with this?", "example_cn": "你能抽出几分钟帮我处理这件事吗？", "tip": "生活高频：spare time（业余时间）、spare key（备用钥匙）、spare parts（备件）；spare a moment = 抽空", "date_added": "2026-12-19", "lang": "en"},
-  {"word": "afford", "phonetic": "/əˈfɔːrd/", "meaning": "负担得起、买得起；承担（后果）", "example": "I can't afford to buy a new car this year.", "example_cn": "今年我买不起新车。", "tip": "常与 can/can't 连用：can't afford to do sth = 承担不起做某事的后果；afford 后接名词或不定式，不接 doing", "date_added": "2026-12-19", "lang": "en"}
+  {"word": "afford", "phonetic": "/əˈfɔːrd/", "meaning": "负担得起、买得起；承担（后果）", "example": "I can't afford to buy a new car this year.", "example_cn": "今年我买不起新车。", "tip": "常与 can/can't 连用：can't afford to do sth = 承担不起做某事的后果；afford 后接名词或不定式，不接 doing", "date_added": "2026-12-19", "lang": "en"},
+  {"word":"multitask","phonetic":"/ˌmʌltiˈtæsk/","meaning":"同时处理多项任务；多任务处理","example":"Many managers have to multitask during a busy workday.","example_cn":"许多管理者在忙碌的工作日里不得不同时处理多项任务。","tip":"multi（多）+ task（任务）= 一心多用；衍生词 multitasking 多任务处理","date_added":"2026-12-20","lang":"en"},
+  {"word":"revise","phonetic":"/rɪˈvaɪz/","meaning":"修订、修改；复习（英式）","example":"Please revise the report before sending it to the client.","example_cn":"请把报告修改后再发给客户。","tip":"re（再）+ vise（看）= 再看一遍 = 修订；英式英语里还指复习功课","date_added":"2026-12-20","lang":"en"},
+  {"word":"organize","phonetic":"/ˈɔːrɡənaɪz/","meaning":"组织、筹备；整理、使有条理","example":"She spent the weekend organizing her desk and files.","example_cn":"她花了一个周末整理桌子和文件。","tip":"organ（器官/有机整体）+ ize = 让事物井然有序","date_added":"2026-12-20","lang":"en"},
+  {"word":"borrow","phonetic":"/ˈbɒroʊ/","meaning":"借入、借用","example":"Can I borrow your pen for a moment?","example_cn":"我可以借用一下你的笔吗？","tip":"borrow…from（从…借入）vs lend…to（借给…）：borrow 借进来，lend 借出去","date_added":"2026-12-20","lang":"en"},
+  {"word":"notice","phonetic":"/ˈnoʊtɪs/","meaning":"注意、留意；通知、告示；提前通知","example":"Did you notice the change in our meeting schedule?","example_cn":"你注意到我们会议时间的变化了吗？","tip":"一词多义：动词注意到，名词通知/告示；give notice 还有提前通知/辞职通知之意","date_added":"2026-12-20","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
