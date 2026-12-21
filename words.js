@@ -1,4 +1,4 @@
-// 英语词库（938词）
+// 英语词库（943词）
 var EMBEDDED_EN = [
 
 
@@ -940,7 +940,12 @@ var EMBEDDED_EN = [
   {"word":"revise","phonetic":"/rɪˈvaɪz/","meaning":"修订、修改；复习（英式）","example":"Please revise the report before sending it to the client.","example_cn":"请把报告修改后再发给客户。","tip":"re（再）+ vise（看）= 再看一遍 = 修订；英式英语里还指复习功课","date_added":"2026-12-20","lang":"en"},
   {"word":"organize","phonetic":"/ˈɔːrɡənaɪz/","meaning":"组织、筹备；整理、使有条理","example":"She spent the weekend organizing her desk and files.","example_cn":"她花了一个周末整理桌子和文件。","tip":"organ（器官/有机整体）+ ize = 让事物井然有序","date_added":"2026-12-20","lang":"en"},
   {"word":"borrow","phonetic":"/ˈbɒroʊ/","meaning":"借入、借用","example":"Can I borrow your pen for a moment?","example_cn":"我可以借用一下你的笔吗？","tip":"borrow…from（从…借入）vs lend…to（借给…）：borrow 借进来，lend 借出去","date_added":"2026-12-20","lang":"en"},
-  {"word":"notice","phonetic":"/ˈnoʊtɪs/","meaning":"注意、留意；通知、告示；提前通知","example":"Did you notice the change in our meeting schedule?","example_cn":"你注意到我们会议时间的变化了吗？","tip":"一词多义：动词注意到，名词通知/告示；give notice 还有提前通知/辞职通知之意","date_added":"2026-12-20","lang":"en"}
+  {"word":"notice","phonetic":"/ˈnoʊtɪs/","meaning":"注意、留意；通知、告示；提前通知","example":"Did you notice the change in our meeting schedule?","example_cn":"你注意到我们会议时间的变化了吗？","tip":"一词多义：动词注意到，名词通知/告示；give notice 还有提前通知/辞职通知之意","date_added":"2026-12-20","lang":"en"},
+  {"word":"prepare","phonetic":"/prɪˈper/","meaning":"准备、预备；使做好准备","example":"We need to prepare the slides before tomorrow's meeting.","example_cn":"我们需要在明天的会议前准备好演示文稿。","tip":"pre（在前）+ pare（准备）= 提前准备；prepare for 为…做准备","date_added":"2026-12-21","lang":"en"},
+  {"word":"consider","phonetic":"/kənˈsɪdər/","meaning":"考虑、斟酌；认为","example":"Please consider all the options before making a decision.","example_cn":"做决定之前，请考虑所有可选方案。","tip":"con（一起）+ sider（看）= 放在一起仔细看 = 考虑；consider doing 考虑做某事","date_added":"2026-12-21","lang":"en"},
+  {"word":"manage","phonetic":"/ˈmænɪdʒ/","meaning":"管理、经营；设法完成（困难的事）","example":"She manages a small team of five designers.","example_cn":"她管理着一个由五名设计师组成的小团队。","tip":"源自 hand（手）→ 亲手掌控；manage to do 表示克服困难后做到","date_added":"2026-12-21","lang":"en"},
+  {"word":"lend","phonetic":"/lend/","meaning":"借出、借给；提供（帮助、支持）","example":"Could you lend me your umbrella? It's raining outside.","example_cn":"外面下雨了，你能把伞借给我吗？","tip":"lend…to…（把…借给…）vs borrow…from…（从…借入）：lend 借出去","date_added":"2026-12-21","lang":"en"},
+  {"word":"book","phonetic":"/bʊk/","meaning":"预订（票、座位、房间等）；书","example":"I'd like to book a table for two at seven o'clock.","example_cn":"我想预订今晚七点的两人桌位。","tip":"名词是书，动词常表示预订；book a flight/hotel/table 分别指订机票/酒店/桌位","date_added":"2026-12-21","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
