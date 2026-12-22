@@ -1,4 +1,4 @@
-// 英语词库（943词）
+// 英语词库（948词）
 var EMBEDDED_EN = [
 
 
@@ -945,7 +945,12 @@ var EMBEDDED_EN = [
   {"word":"consider","phonetic":"/kənˈsɪdər/","meaning":"考虑、斟酌；认为","example":"Please consider all the options before making a decision.","example_cn":"做决定之前，请考虑所有可选方案。","tip":"con（一起）+ sider（看）= 放在一起仔细看 = 考虑；consider doing 考虑做某事","date_added":"2026-12-21","lang":"en"},
   {"word":"manage","phonetic":"/ˈmænɪdʒ/","meaning":"管理、经营；设法完成（困难的事）","example":"She manages a small team of five designers.","example_cn":"她管理着一个由五名设计师组成的小团队。","tip":"源自 hand（手）→ 亲手掌控；manage to do 表示克服困难后做到","date_added":"2026-12-21","lang":"en"},
   {"word":"lend","phonetic":"/lend/","meaning":"借出、借给；提供（帮助、支持）","example":"Could you lend me your umbrella? It's raining outside.","example_cn":"外面下雨了，你能把伞借给我吗？","tip":"lend…to…（把…借给…）vs borrow…from…（从…借入）：lend 借出去","date_added":"2026-12-21","lang":"en"},
-  {"word":"book","phonetic":"/bʊk/","meaning":"预订（票、座位、房间等）；书","example":"I'd like to book a table for two at seven o'clock.","example_cn":"我想预订今晚七点的两人桌位。","tip":"名词是书，动词常表示预订；book a flight/hotel/table 分别指订机票/酒店/桌位","date_added":"2026-12-21","lang":"en"}
+  {"word":"book","phonetic":"/bʊk/","meaning":"预订（票、座位、房间等）；书","example":"I'd like to book a table for two at seven o'clock.","example_cn":"我想预订今晚七点的两人桌位。","tip":"名词是书，动词常表示预订；book a flight/hotel/table 分别指订机票/酒店/桌位","date_added":"2026-12-21","lang":"en"},
+  {"word":"check","phonetic":"/tʃek/","meaning":"检查、核对；查看；支票","example":"Could you check the figures before I send the report?","example_cn":"我把报告发出去之前，你能帮我核对一下数字吗？","tip":"check with sb 先跟某人确认；check in 报到/入住；check out 结账退房/看看","date_added":"2026-12-22","lang":"en"},
+  {"word":"deal","phonetic":"/diːl/","meaning":"交易、协议；处理（deal with）；大量","example":"We closed the deal after two rounds of negotiation.","example_cn":"经过两轮谈判，我们达成了这笔交易。","tip":"deal with 处理/应对；a big deal 大事；It's no big deal 没什么大不了","date_added":"2026-12-22","lang":"en"},
+  {"word":"realize","phonetic":"/ˈriːəlaɪz/","meaning":"意识到、明白；实现（目标、梦想）","example":"I didn't realize how much time the task would take.","example_cn":"我没意识到这项任务会花这么多时间。","tip":"real（真实的）+ ize（使…）= 使成真→实现；也常表「突然意识到」（英式拼写 realise）","date_added":"2026-12-22","lang":"en"},
+  {"word":"explain","phonetic":"/ɪkˈspleɪn/","meaning":"解释、说明","example":"Could you explain how the new system works?","example_cn":"你能解释一下新系统是怎么运作的吗？","tip":"explain sth to sb（向某人解释某事），不能说 explain sb sth；explain away 找借口搪塞","date_added":"2026-12-22","lang":"en"},
+  {"word":"repay","phonetic":"/rɪˈpeɪ/","meaning":"偿还（贷款、债务）；报答","example":"I'll repay the loan in monthly installments.","example_cn":"我会按月分期偿还这笔贷款。","tip":"re（回）+ pay（付）= 付回去；串记 borrow 借入 → lend 借出 → repay 还；repay sb for sth 报答某人","date_added":"2026-12-22","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
