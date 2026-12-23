@@ -1,4 +1,4 @@
-// 英语词库（948词）
+// 英语词库（953词）
 var EMBEDDED_EN = [
 
 
@@ -950,7 +950,12 @@ var EMBEDDED_EN = [
   {"word":"deal","phonetic":"/diːl/","meaning":"交易、协议；处理（deal with）；大量","example":"We closed the deal after two rounds of negotiation.","example_cn":"经过两轮谈判，我们达成了这笔交易。","tip":"deal with 处理/应对；a big deal 大事；It's no big deal 没什么大不了","date_added":"2026-12-22","lang":"en"},
   {"word":"realize","phonetic":"/ˈriːəlaɪz/","meaning":"意识到、明白；实现（目标、梦想）","example":"I didn't realize how much time the task would take.","example_cn":"我没意识到这项任务会花这么多时间。","tip":"real（真实的）+ ize（使…）= 使成真→实现；也常表「突然意识到」（英式拼写 realise）","date_added":"2026-12-22","lang":"en"},
   {"word":"explain","phonetic":"/ɪkˈspleɪn/","meaning":"解释、说明","example":"Could you explain how the new system works?","example_cn":"你能解释一下新系统是怎么运作的吗？","tip":"explain sth to sb（向某人解释某事），不能说 explain sb sth；explain away 找借口搪塞","date_added":"2026-12-22","lang":"en"},
-  {"word":"repay","phonetic":"/rɪˈpeɪ/","meaning":"偿还（贷款、债务）；报答","example":"I'll repay the loan in monthly installments.","example_cn":"我会按月分期偿还这笔贷款。","tip":"re（回）+ pay（付）= 付回去；串记 borrow 借入 → lend 借出 → repay 还；repay sb for sth 报答某人","date_added":"2026-12-22","lang":"en"}
+  {"word":"repay","phonetic":"/rɪˈpeɪ/","meaning":"偿还（贷款、债务）；报答","example":"I'll repay the loan in monthly installments.","example_cn":"我会按月分期偿还这笔贷款。","tip":"re（回）+ pay（付）= 付回去；串记 borrow 借入 → lend 借出 → repay 还；repay sb for sth 报答某人","date_added":"2026-12-22","lang":"en"},
+  {"word":"save","phonetic":"/seɪv/","meaning":"节省；储存；拯救；存钱","example":"Taking the train saves me both time and money.","example_cn":"坐火车既省我的时间，也省钱。","tip":"save time/money 省时间/省钱；save up 攒钱；save for 为…存钱","date_added":"2026-12-23","lang":"en"},
+  {"word":"recall","phonetic":"/rɪˈkɔːl/","meaning":"回忆起；回想；召回","example":"I don't recall where I put the keys.","example_cn":"我想不起来把钥匙放哪儿了。","tip":"re（回）+ call（叫）= 把往事叫回来；recall doing sth 记得做过某事","date_added":"2026-12-23","lang":"en"},
+  {"word":"goal","phonetic":"/ɡəʊl/","meaning":"目标；目的；球门；得分","example":"My main goal is to improve my English this year.","example_cn":"我今年的主要目标是提高英语水平。","tip":"achieve/reach a goal 实现目标；set a goal 设定目标；goal 与 aim 常可互换","date_added":"2026-12-23","lang":"en"},
+  {"word":"share","phonetic":"/ʃeə(r)/","meaning":"分享；共用；份额；股份","example":"Could you share the meeting notes with the team?","example_cn":"你能把会议记录分享给团队吗？","tip":"share sth with sb 与某人分享；market share 市场份额；go shares 平分","date_added":"2026-12-23","lang":"en"},
+  {"word":"solve","phonetic":"/sɒlv/","meaning":"解决（问题）；解答（谜题）","example":"We need to solve this problem before Friday.","example_cn":"我们需要在星期五之前解决这个问题。","tip":"solve a problem 解决问题；solution 是名词「解决方法」；resolve 更侧重调解或决心","date_added":"2026-12-23","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
