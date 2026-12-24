@@ -1,4 +1,4 @@
-// 英语词库（953词）
+// 英语词库（958词）
 var EMBEDDED_EN = [
 
 
@@ -955,7 +955,12 @@ var EMBEDDED_EN = [
   {"word":"recall","phonetic":"/rɪˈkɔːl/","meaning":"回忆起；回想；召回","example":"I don't recall where I put the keys.","example_cn":"我想不起来把钥匙放哪儿了。","tip":"re（回）+ call（叫）= 把往事叫回来；recall doing sth 记得做过某事","date_added":"2026-12-23","lang":"en"},
   {"word":"goal","phonetic":"/ɡəʊl/","meaning":"目标；目的；球门；得分","example":"My main goal is to improve my English this year.","example_cn":"我今年的主要目标是提高英语水平。","tip":"achieve/reach a goal 实现目标；set a goal 设定目标；goal 与 aim 常可互换","date_added":"2026-12-23","lang":"en"},
   {"word":"share","phonetic":"/ʃeə(r)/","meaning":"分享；共用；份额；股份","example":"Could you share the meeting notes with the team?","example_cn":"你能把会议记录分享给团队吗？","tip":"share sth with sb 与某人分享；market share 市场份额；go shares 平分","date_added":"2026-12-23","lang":"en"},
-  {"word":"solve","phonetic":"/sɒlv/","meaning":"解决（问题）；解答（谜题）","example":"We need to solve this problem before Friday.","example_cn":"我们需要在星期五之前解决这个问题。","tip":"solve a problem 解决问题；solution 是名词「解决方法」；resolve 更侧重调解或决心","date_added":"2026-12-23","lang":"en"}
+  {"word":"solve","phonetic":"/sɒlv/","meaning":"解决（问题）；解答（谜题）","example":"We need to solve this problem before Friday.","example_cn":"我们需要在星期五之前解决这个问题。","tip":"solve a problem 解决问题；solution 是名词「解决方法」；resolve 更侧重调解或决心","date_added":"2026-12-23","lang":"en"},
+  {"word":"avoid","phonetic":"/əˈvɔɪd/","meaning":"避免；避开；躲开","example":"We should avoid scheduling meetings on Friday afternoon.","example_cn":"我们应避免把会议安排在周五下午。","tip":"a（离开）+ void（空）= 留出空当躲开；avoid 后只接 doing，不接 to do：avoid making mistakes","date_added":"2026-12-24","lang":"en"},
+  {"word":"compare","phonetic":"/kəmˈpeə(r)/","meaning":"比较；对比；把…比作","example":"Compare the two quotes before choosing a supplier.","example_cn":"选供应商前先对比一下这两份报价。","tip":"com（一起）+ pare（使相等）= 放一起比；compare A with B 对比差异，compare A to B 比作；名词 comparison","date_added":"2026-12-24","lang":"en"},
+  {"word":"require","phonetic":"/rɪˈkwaɪə(r)/","meaning":"需要；要求；规定","example":"This job requires you to work with international clients.","example_cn":"这份工作需要你与国际客户打交道。","tip":"re（再）+ quire（寻求）= 反复需要；require sb to do sth 要求某人做；名词 requirement（要求、条件）","date_added":"2026-12-24","lang":"en"},
+  {"word":"mention","phonetic":"/ˈmenʃn/","meaning":"提到；说起；提及","example":"Did she mention the deadline in her email?","example_cn":"她在邮件里提到截止日期了吗？","tip":"ment（心思，同 mental）+ ion = 放进话里说一句；别拼成 mentoin；别人道谢回一句 Don't mention it（不客气）","date_added":"2026-12-24","lang":"en"},
+  {"word":"cover","phonetic":"/ˈkʌvə(r)/","meaning":"覆盖；涵盖；支付；顶替；报道","example":"I will cover for you while you are on leave.","example_cn":"你休假期间我替你顶班。","tip":"一词多义：cover the cost 承担费用、cover for sb 代班、news cover 新闻报道、cover letter 求职信；下划线本义「盖住」","date_added":"2026-12-24","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
