@@ -1,4 +1,4 @@
-// 英语词库（958词）
+// 英语词库（963词）
 var EMBEDDED_EN = [
 
 
@@ -960,7 +960,12 @@ var EMBEDDED_EN = [
   {"word":"compare","phonetic":"/kəmˈpeə(r)/","meaning":"比较；对比；把…比作","example":"Compare the two quotes before choosing a supplier.","example_cn":"选供应商前先对比一下这两份报价。","tip":"com（一起）+ pare（使相等）= 放一起比；compare A with B 对比差异，compare A to B 比作；名词 comparison","date_added":"2026-12-24","lang":"en"},
   {"word":"require","phonetic":"/rɪˈkwaɪə(r)/","meaning":"需要；要求；规定","example":"This job requires you to work with international clients.","example_cn":"这份工作需要你与国际客户打交道。","tip":"re（再）+ quire（寻求）= 反复需要；require sb to do sth 要求某人做；名词 requirement（要求、条件）","date_added":"2026-12-24","lang":"en"},
   {"word":"mention","phonetic":"/ˈmenʃn/","meaning":"提到；说起；提及","example":"Did she mention the deadline in her email?","example_cn":"她在邮件里提到截止日期了吗？","tip":"ment（心思，同 mental）+ ion = 放进话里说一句；别拼成 mentoin；别人道谢回一句 Don't mention it（不客气）","date_added":"2026-12-24","lang":"en"},
-  {"word":"cover","phonetic":"/ˈkʌvə(r)/","meaning":"覆盖；涵盖；支付；顶替；报道","example":"I will cover for you while you are on leave.","example_cn":"你休假期间我替你顶班。","tip":"一词多义：cover the cost 承担费用、cover for sb 代班、news cover 新闻报道、cover letter 求职信；下划线本义「盖住」","date_added":"2026-12-24","lang":"en"}
+  {"word":"cover","phonetic":"/ˈkʌvə(r)/","meaning":"覆盖；涵盖；支付；顶替；报道","example":"I will cover for you while you are on leave.","example_cn":"你休假期间我替你顶班。","tip":"一词多义：cover the cost 承担费用、cover for sb 代班、news cover 新闻报道、cover letter 求职信；下划线本义「盖住」","date_added":"2026-12-24","lang":"en"},
+  {"word":"suggest","phonetic":"/səˈdʒest/","meaning":"建议；提议；暗示","example":"I suggest moving the meeting to Thursday morning.","example_cn":"我建议把会议改到周四上午。","tip":"sug（在下面）+ gest（带来）= 把想法递上来；suggest doing sth（不要说 suggest to do），名词 suggestion；另有「暗示」义","date_added":"2026-12-25","lang":"en"},
+  {"word":"order","phonetic":"/ˈɔːdə(r)/","meaning":"点单；订购；订单；秩序；命令","example":"Could I order a coffee and a sandwich, please?","example_cn":"能点一杯咖啡和一个三明治吗？","tip":"一词多义：点单/订购、place an order 下单、in order 整齐/有序、out of order 出故障、order sb to do 命令；in order to = 为了","date_added":"2026-12-25","lang":"en"},
+  {"word":"reduce","phonetic":"/rɪˈdjuːs/","meaning":"减少；降低；缩小","example":"We need to reduce costs without lowering quality.","example_cn":"我们需要在不降低质量的前提下降低成本。","tip":"re（往回）+ duce（带领）= 往回带 → 减少；reduce A to B 降到 B，reduce A by B 减少了 B；名词 reduction","date_added":"2026-12-25","lang":"en"},
+  {"word":"accept","phonetic":"/əkˈsept/","meaning":"接受；认可；同意","example":"She accepted the job offer on Monday.","example_cn":"她周一接受了这份工作邀约。","tip":"ac（朝向）+ cept（抓取）= 接住 → 接受；和 receive 辨析：receive 只是「收到」，accept 是「愿意要」；accept an offer / invitation","date_added":"2026-12-25","lang":"en"},
+  {"word":"describe","phonetic":"/dɪˈskraɪb/","meaning":"描述；形容；说明","example":"Can you describe the problem in detail?","example_cn":"你能详细描述一下这个问题吗？","tip":"de（向下）+ scribe（写）= 写下来 → 描述；搭配 describe sth to sb（不说 describe sb sth）；名词 description","date_added":"2026-12-25","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
