@@ -1,4 +1,4 @@
-// 英语词库（963词）
+// 英语词库（968词）
 var EMBEDDED_EN = [
 
 
@@ -965,7 +965,12 @@ var EMBEDDED_EN = [
   {"word":"order","phonetic":"/ˈɔːdə(r)/","meaning":"点单；订购；订单；秩序；命令","example":"Could I order a coffee and a sandwich, please?","example_cn":"能点一杯咖啡和一个三明治吗？","tip":"一词多义：点单/订购、place an order 下单、in order 整齐/有序、out of order 出故障、order sb to do 命令；in order to = 为了","date_added":"2026-12-25","lang":"en"},
   {"word":"reduce","phonetic":"/rɪˈdjuːs/","meaning":"减少；降低；缩小","example":"We need to reduce costs without lowering quality.","example_cn":"我们需要在不降低质量的前提下降低成本。","tip":"re（往回）+ duce（带领）= 往回带 → 减少；reduce A to B 降到 B，reduce A by B 减少了 B；名词 reduction","date_added":"2026-12-25","lang":"en"},
   {"word":"accept","phonetic":"/əkˈsept/","meaning":"接受；认可；同意","example":"She accepted the job offer on Monday.","example_cn":"她周一接受了这份工作邀约。","tip":"ac（朝向）+ cept（抓取）= 接住 → 接受；和 receive 辨析：receive 只是「收到」，accept 是「愿意要」；accept an offer / invitation","date_added":"2026-12-25","lang":"en"},
-  {"word":"describe","phonetic":"/dɪˈskraɪb/","meaning":"描述；形容；说明","example":"Can you describe the problem in detail?","example_cn":"你能详细描述一下这个问题吗？","tip":"de（向下）+ scribe（写）= 写下来 → 描述；搭配 describe sth to sb（不说 describe sb sth）；名词 description","date_added":"2026-12-25","lang":"en"}
+  {"word":"describe","phonetic":"/dɪˈskraɪb/","meaning":"描述；形容；说明","example":"Can you describe the problem in detail?","example_cn":"你能详细描述一下这个问题吗？","tip":"de（向下）+ scribe（写）= 写下来 → 描述；搭配 describe sth to sb（不说 describe sb sth）；名词 description","date_added":"2026-12-25","lang":"en"},
+  {"word":"choose","phonetic":"/tʃuːz/","meaning":"选择；挑选；决定","example":"You can choose a time that works best for you.","example_cn":"你可以挑一个对你最方便的时间。","tip":"过去式 chose，过去分词 chosen，别和 choice（名词）混；choose between A and B 在 A 和 B 之间选，choose A (rather than) B 选 A 而不选 B","date_added":"2026-12-26","lang":"en"},
+  {"word":"decide","phonetic":"/dɪˈsaɪd/","meaning":"决定；判定；解决","example":"We decided to postpone the meeting until Friday.","example_cn":"我们决定把会议推迟到周五。","tip":"de（向下）+ cide（切）= 一刀切下去定下来；decide to do 决定做，decide on/against sth 决定选/不选；名词 decision","date_added":"2026-12-26","lang":"en"},
+  {"word":"collect","phonetic":"/kəˈlekt/","meaning":"收集；收取；领取；接走","example":"I will collect my package after work.","example_cn":"我下班后去取快递。","tip":"col（一起）+ lect（收集）= 收到一起；既可用于收集信息，也可表示收取账单、领取包裹、接人；collection 是收集/系列","date_added":"2026-12-26","lang":"en"},
+  {"word":"promise","phonetic":"/ˈprɒmɪs/","meaning":"承诺；保证；许诺；有希望","example":"I promise to send you the report by noon.","example_cn":"我承诺中午前把报告发给你。","tip":"promise sb to do = 承诺某人会做，promise sth to sb = 把某物许诺给某人；a promising start 有希望的开端；promise 作名词是可数","date_added":"2026-12-26","lang":"en"},
+  {"word":"increase","phonetic":"/ɪnˈkriːs/","meaning":"增加；增长（动词）；增加量（名词 /ˈɪŋkriːs/）","example":"Sales increased by ten percent last month.","example_cn":"上个月销售额增长了百分之十。","tip":"in（使）+ crease（增长）= 增长；动词重音在后 /ɪnˈkriːs/，名词在前 /ˈɪŋkriːs/；increase A by B 增加 B，increase A to B 增至 B；反义 decrease","date_added":"2026-12-26","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
