@@ -1,4 +1,4 @@
-// 英语词库（968词）
+// 英语词库（973词）
 var EMBEDDED_EN = [
 
 
@@ -970,7 +970,12 @@ var EMBEDDED_EN = [
   {"word":"decide","phonetic":"/dɪˈsaɪd/","meaning":"决定；判定；解决","example":"We decided to postpone the meeting until Friday.","example_cn":"我们决定把会议推迟到周五。","tip":"de（向下）+ cide（切）= 一刀切下去定下来；decide to do 决定做，decide on/against sth 决定选/不选；名词 decision","date_added":"2026-12-26","lang":"en"},
   {"word":"collect","phonetic":"/kəˈlekt/","meaning":"收集；收取；领取；接走","example":"I will collect my package after work.","example_cn":"我下班后去取快递。","tip":"col（一起）+ lect（收集）= 收到一起；既可用于收集信息，也可表示收取账单、领取包裹、接人；collection 是收集/系列","date_added":"2026-12-26","lang":"en"},
   {"word":"promise","phonetic":"/ˈprɒmɪs/","meaning":"承诺；保证；许诺；有希望","example":"I promise to send you the report by noon.","example_cn":"我承诺中午前把报告发给你。","tip":"promise sb to do = 承诺某人会做，promise sth to sb = 把某物许诺给某人；a promising start 有希望的开端；promise 作名词是可数","date_added":"2026-12-26","lang":"en"},
-  {"word":"increase","phonetic":"/ɪnˈkriːs/","meaning":"增加；增长（动词）；增加量（名词 /ˈɪŋkriːs/）","example":"Sales increased by ten percent last month.","example_cn":"上个月销售额增长了百分之十。","tip":"in（使）+ crease（增长）= 增长；动词重音在后 /ɪnˈkriːs/，名词在前 /ˈɪŋkriːs/；increase A by B 增加 B，increase A to B 增至 B；反义 decrease","date_added":"2026-12-26","lang":"en"}
+  {"word":"increase","phonetic":"/ɪnˈkriːs/","meaning":"增加；增长（动词）；增加量（名词 /ˈɪŋkriːs/）","example":"Sales increased by ten percent last month.","example_cn":"上个月销售额增长了百分之十。","tip":"in（使）+ crease（增长）= 增长；动词重音在后 /ɪnˈkriːs/，名词在前 /ˈɪŋkriːs/；increase A by B 增加 B，increase A to B 增至 B；反义 decrease","date_added":"2026-12-26","lang":"en"},
+  {"word":"replace","phonetic":"/rɪˈpleɪs/","meaning":"替换；取代；把……放回原处","example":"We need to replace the old printer before the team comes back.","example_cn":"团队回来前我们需要把旧打印机换掉。","tip":"re（回）+ place（放）= 放回去 / 换个新的放上去；replace A with B 用 B 替换 A，别写成 replace A by B；名词 replacement（替代品 / 接替者）","date_added":"2026-12-27","lang":"en"},
+  {"word":"expect","phonetic":"/ɪkˈspekt/","meaning":"预料；预计；期待；要求（某人做某事）","example":"The client expects an update by Friday afternoon.","example_cn":"客户预期周五下午前收到进展更新。","tip":"ex（向外）+ spect（看）= 向外张望等结果；expect sb to do / be expected to do；和 look forward to 不同，expect 偏「预计、要求」，不一定带开心情绪；名词 expectation","date_added":"2026-12-27","lang":"en"},
+  {"word":"prefer","phonetic":"/prɪˈfɜː(r)/","meaning":"更喜欢；宁愿；倾向选择","example":"I prefer to start the meeting with a quick agenda check.","example_cn":"我更希望先用几分钟过一遍议程再开会。","tip":"pre（在前）+ fer（拿）= 先拿更想要的那个；prefer A to B / prefer doing A to doing B / prefer to do A rather than do B；过去式 preferred 要双写 r","date_added":"2026-12-27","lang":"en"},
+  {"word":"include","phonetic":"/ɪnˈkluːd/","meaning":"包括；包含；把……列入","example":"The package includes free delivery and a one-year warranty.","example_cn":"这个套餐包含免费配送和一年保修。","tip":"in（里）+ clude（关）= 关进同一范围里；including 是介词（包括……在内），名词 + included 放后面；include 列「部分成员」，contain 指「整体内含 / 容纳」","date_added":"2026-12-27","lang":"en"},
+  {"word":"allow","phonetic":"/əˈlaʊ/","meaning":"允许；准许；留出（时间、空间、余地）","example":"Please allow at least two days for the documents to arrive.","example_cn":"请至少预留两天时间等文件送达。","tip":"allow sb to do sth / allow doing sth（没有 allow sb doing）；allow for 是「考虑到、预留」，邮件里很常用；名词 allowance 指津贴、零用钱或容许量","date_added":"2026-12-27","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
