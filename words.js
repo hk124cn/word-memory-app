@@ -1,4 +1,4 @@
-// 英语词库（973词）
+// 英语词库（978词）
 var EMBEDDED_EN = [
 
 
@@ -975,7 +975,12 @@ var EMBEDDED_EN = [
   {"word":"expect","phonetic":"/ɪkˈspekt/","meaning":"预料；预计；期待；要求（某人做某事）","example":"The client expects an update by Friday afternoon.","example_cn":"客户预期周五下午前收到进展更新。","tip":"ex（向外）+ spect（看）= 向外张望等结果；expect sb to do / be expected to do；和 look forward to 不同，expect 偏「预计、要求」，不一定带开心情绪；名词 expectation","date_added":"2026-12-27","lang":"en"},
   {"word":"prefer","phonetic":"/prɪˈfɜː(r)/","meaning":"更喜欢；宁愿；倾向选择","example":"I prefer to start the meeting with a quick agenda check.","example_cn":"我更希望先用几分钟过一遍议程再开会。","tip":"pre（在前）+ fer（拿）= 先拿更想要的那个；prefer A to B / prefer doing A to doing B / prefer to do A rather than do B；过去式 preferred 要双写 r","date_added":"2026-12-27","lang":"en"},
   {"word":"include","phonetic":"/ɪnˈkluːd/","meaning":"包括；包含；把……列入","example":"The package includes free delivery and a one-year warranty.","example_cn":"这个套餐包含免费配送和一年保修。","tip":"in（里）+ clude（关）= 关进同一范围里；including 是介词（包括……在内），名词 + included 放后面；include 列「部分成员」，contain 指「整体内含 / 容纳」","date_added":"2026-12-27","lang":"en"},
-  {"word":"allow","phonetic":"/əˈlaʊ/","meaning":"允许；准许；留出（时间、空间、余地）","example":"Please allow at least two days for the documents to arrive.","example_cn":"请至少预留两天时间等文件送达。","tip":"allow sb to do sth / allow doing sth（没有 allow sb doing）；allow for 是「考虑到、预留」，邮件里很常用；名词 allowance 指津贴、零用钱或容许量","date_added":"2026-12-27","lang":"en"}
+  {"word":"allow","phonetic":"/əˈlaʊ/","meaning":"允许；准许；留出（时间、空间、余地）","example":"Please allow at least two days for the documents to arrive.","example_cn":"请至少预留两天时间等文件送达。","tip":"allow sb to do sth / allow doing sth（没有 allow sb doing）；allow for 是「考虑到、预留」，邮件里很常用；名词 allowance 指津贴、零用钱或容许量","date_added":"2026-12-27","lang":"en"},
+  {"word":"assign","phonetic":"/əˈsaɪn/","meaning":"分配；指派；布置（任务）","example":"The manager assigned the new client to our team.","example_cn":"经理把这位新客户分配给了我们团队。","tip":"as（向）+ sign（签派）= 把任务「签到」某人名下；assign sth to sb = assign sb sth，assign sb to a project 派某人进某项目；名词 assignment（任务／作业）","date_added":"2026-12-28","lang":"en"},
+  {"word":"reply","phonetic":"/rɪˈplaɪ/","meaning":"回复；回答；回应","example":"I will reply to your email as soon as I check the figures.","example_cn":"我核对完数据就立刻回复你的邮件。","tip":"re（回）+ ply（折回）= 把话折回去；reply to sb / reply to an email，接人或邮件必须加 to，别写 reply an email；in reply to 为「回复……」，名词与动词同形","date_added":"2026-12-28","lang":"en"},
+  {"word":"provide","phonetic":"/prəˈvaɪd/","meaning":"提供；供给；备办（食物、设备、资料）","example":"The company provides employees with free lunch on weekdays.","example_cn":"公司工作日为员工提供免费午餐。","tip":"pro（提前）+ vide（看）= 提前备好给人用；provide sb with sth = provide sth for sb；provided (that) 是连词「只要、假如」，邮件里很实用；名词 provider（供应商／提供方）","date_added":"2026-12-28","lang":"en"},
+  {"word":"pack","phonetic":"/pæk/","meaning":"收拾（行李）；打包；把……塞进","example":"I need to pack my suitcase tonight because the flight leaves at 7 a.m.","example_cn":"今晚得收拾行李箱，航班早上 7 点起飞。","tip":"想象把东西「啪嗒」塞满一包；pack up 收拾完毕／打点行李，pack for a trip 为旅行收拾，be packed with 挤满（The train was packed with commuters）；反义 unpack 拆包","date_added":"2026-12-28","lang":"en"},
+  {"word":"clear","phonetic":"/klɪə(r)/","meaning":"清理；清除；清楚的；晴朗的","example":"Could you clear your desk before the meeting starts?","example_cn":"会议开始前能把桌面收拾一下吗？","tip":"一词三用：clear the table 收拾桌子、clear the schedule 空出日程、clear instructions 清楚的说明；clear up 整理／澄清（误会、天气放晴），clear out 彻底清空","date_added":"2026-12-28","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
