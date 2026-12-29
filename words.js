@@ -1,4 +1,4 @@
-// 英语词库（978词）
+// 英语词库（983词）
 var EMBEDDED_EN = [
 
 
@@ -980,7 +980,12 @@ var EMBEDDED_EN = [
   {"word":"reply","phonetic":"/rɪˈplaɪ/","meaning":"回复；回答；回应","example":"I will reply to your email as soon as I check the figures.","example_cn":"我核对完数据就立刻回复你的邮件。","tip":"re（回）+ ply（折回）= 把话折回去；reply to sb / reply to an email，接人或邮件必须加 to，别写 reply an email；in reply to 为「回复……」，名词与动词同形","date_added":"2026-12-28","lang":"en"},
   {"word":"provide","phonetic":"/prəˈvaɪd/","meaning":"提供；供给；备办（食物、设备、资料）","example":"The company provides employees with free lunch on weekdays.","example_cn":"公司工作日为员工提供免费午餐。","tip":"pro（提前）+ vide（看）= 提前备好给人用；provide sb with sth = provide sth for sb；provided (that) 是连词「只要、假如」，邮件里很实用；名词 provider（供应商／提供方）","date_added":"2026-12-28","lang":"en"},
   {"word":"pack","phonetic":"/pæk/","meaning":"收拾（行李）；打包；把……塞进","example":"I need to pack my suitcase tonight because the flight leaves at 7 a.m.","example_cn":"今晚得收拾行李箱，航班早上 7 点起飞。","tip":"想象把东西「啪嗒」塞满一包；pack up 收拾完毕／打点行李，pack for a trip 为旅行收拾，be packed with 挤满（The train was packed with commuters）；反义 unpack 拆包","date_added":"2026-12-28","lang":"en"},
-  {"word":"clear","phonetic":"/klɪə(r)/","meaning":"清理；清除；清楚的；晴朗的","example":"Could you clear your desk before the meeting starts?","example_cn":"会议开始前能把桌面收拾一下吗？","tip":"一词三用：clear the table 收拾桌子、clear the schedule 空出日程、clear instructions 清楚的说明；clear up 整理／澄清（误会、天气放晴），clear out 彻底清空","date_added":"2026-12-28","lang":"en"}
+  {"word":"clear","phonetic":"/klɪə(r)/","meaning":"清理；清除；清楚的；晴朗的","example":"Could you clear your desk before the meeting starts?","example_cn":"会议开始前能把桌面收拾一下吗？","tip":"一词三用：clear the table 收拾桌子、clear the schedule 空出日程、clear instructions 清楚的说明；clear up 整理／澄清（误会、天气放晴），clear out 彻底清空","date_added":"2026-12-28","lang":"en"},
+  {"word":"discuss","phonetic":"/dɪˈskʌs/","meaning":"讨论；商议；详述","example":"Let us discuss the deadline before we send the proposal to the client.","example_cn":"在把方案发给客户之前，我们先讨论一下截止日期。","tip":"dis（分开）+ cuss（敲打）= 把想法摊开「敲」一遍；discuss sth 直接接宾语，不加 about（discuss about the plan ✗）；名词 discussion，常见 under discussion（正在讨论中）、have a discussion about","date_added":"2026-12-29","lang":"en"},
+  {"word":"briefly","phonetic":"/ˈbriːfli/","meaning":"简短地；简要地","example":"Could you briefly explain how the new approval process works?","example_cn":"能简要说明一下新的审批流程怎么走吗？","tip":"brief（简短的）+ ly = 会议和邮件高频副词；to put it briefly 长话短说，briefly go through 快速过一遍；同根名词 brief（简报／任务说明）、动词 brief sb on sth（向某人简要介绍）","date_added":"2026-12-29","lang":"en"},
+  {"word":"receive","phonetic":"/rɪˈsiːv/","meaning":"收到；接收；接待","example":"I received your invoice this morning, but the amount does not match our records.","example_cn":"今早收到了你们的发票，但金额和我们记录不符。","tip":"re（回）+ ceive（拿）= 拿过来；receive an email / feedback / a payment 侧重客观「收到」，accept 侧重主观「接受」（receive an invitation 但 decline it）；还可指接待客人、接收信号，名词 receiver（接收者／听筒）","date_added":"2026-12-29","lang":"en"},
+  {"word":"spend","phonetic":"/spend/","meaning":"花费（时间、金钱）；度过","example":"I spend about twenty minutes every morning checking and replying to emails.","example_cn":"我每天早上花大约二十分钟查收和回复邮件。","tip":"三兄弟辨析：人 + spend 时间/钱 + on sth 或 (in) doing sth；物 + cost 钱；It takes sb + 时间 + to do；spend the weekend with family 则表示「度过」；过去式／过去分词 spent","date_added":"2026-12-29","lang":"en"},
+  {"word":"wipe","phonetic":"/waɪp/","meaning":"擦；抹去；擦掉","example":"Please wipe the whiteboard clean before the next team meeting.","example_cn":"下次团队会议前请把白板擦干净。","tip":"wipe the table / wipe the screen 擦干净，wipe up 擦掉洒出的液体，wipe sth off 从……上抹掉；引申 wipe out 彻底清除／消灭（wipe out the data），名词与动词同形","date_added":"2026-12-29","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
