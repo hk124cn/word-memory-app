@@ -1,4 +1,4 @@
-// 英语词库（983词）
+// 英语词库（988词）
 var EMBEDDED_EN = [
 
 
@@ -985,7 +985,12 @@ var EMBEDDED_EN = [
   {"word":"briefly","phonetic":"/ˈbriːfli/","meaning":"简短地；简要地","example":"Could you briefly explain how the new approval process works?","example_cn":"能简要说明一下新的审批流程怎么走吗？","tip":"brief（简短的）+ ly = 会议和邮件高频副词；to put it briefly 长话短说，briefly go through 快速过一遍；同根名词 brief（简报／任务说明）、动词 brief sb on sth（向某人简要介绍）","date_added":"2026-12-29","lang":"en"},
   {"word":"receive","phonetic":"/rɪˈsiːv/","meaning":"收到；接收；接待","example":"I received your invoice this morning, but the amount does not match our records.","example_cn":"今早收到了你们的发票，但金额和我们记录不符。","tip":"re（回）+ ceive（拿）= 拿过来；receive an email / feedback / a payment 侧重客观「收到」，accept 侧重主观「接受」（receive an invitation 但 decline it）；还可指接待客人、接收信号，名词 receiver（接收者／听筒）","date_added":"2026-12-29","lang":"en"},
   {"word":"spend","phonetic":"/spend/","meaning":"花费（时间、金钱）；度过","example":"I spend about twenty minutes every morning checking and replying to emails.","example_cn":"我每天早上花大约二十分钟查收和回复邮件。","tip":"三兄弟辨析：人 + spend 时间/钱 + on sth 或 (in) doing sth；物 + cost 钱；It takes sb + 时间 + to do；spend the weekend with family 则表示「度过」；过去式／过去分词 spent","date_added":"2026-12-29","lang":"en"},
-  {"word":"wipe","phonetic":"/waɪp/","meaning":"擦；抹去；擦掉","example":"Please wipe the whiteboard clean before the next team meeting.","example_cn":"下次团队会议前请把白板擦干净。","tip":"wipe the table / wipe the screen 擦干净，wipe up 擦掉洒出的液体，wipe sth off 从……上抹掉；引申 wipe out 彻底清除／消灭（wipe out the data），名词与动词同形","date_added":"2026-12-29","lang":"en"}
+  {"word":"wipe","phonetic":"/waɪp/","meaning":"擦；抹去；擦掉","example":"Please wipe the whiteboard clean before the next team meeting.","example_cn":"下次团队会议前请把白板擦干净。","tip":"wipe the table / wipe the screen 擦干净，wipe up 擦掉洒出的液体，wipe sth off 从……上抹掉；引申 wipe out 彻底清除／消灭（wipe out the data），名词与动词同形","date_added":"2026-12-29","lang":"en"},
+  {"word":"forward","phonetic":"/ˈfɔːrwərd/","meaning":"转发；向前；促进","example":"Could you forward the client's email to the whole team?","example_cn":"你能把客户的邮件转发给整个团队吗？","tip":"邮件里 forward 就是「转发」（forward an email to sb）；look forward to 期待，to 是介词，后接名词或 doing（looking forward to seeing you）；还可作形容词「向前的」（forward planning）","date_added":"2026-12-30","lang":"en"},
+  {"word":"status","phonetic":"/ˈsteɪtəs/","meaning":"状态；进展；地位","example":"Please send me a quick status update before the meeting starts.","example_cn":"会议开始前请给我发一份简短的进度更新。","tip":"status update / status report 进度汇报，职场高频；也可指社会地位（social status）；重音在第一音节，复数 statuses；别和 statue（雕像）、stature（身高）搞混","date_added":"2026-12-30","lang":"en"},
+  {"word":"advise","phonetic":"/ədˈvaɪz/","meaning":"建议；劝告；正式通知","example":"I'd advise you to confirm the delivery date before placing the order.","example_cn":"我建议你下单前先确认交货日期。","tip":"搭配 advise sb to do sth（不说 advise doing）；动词 advise /ədˈvaɪz/ 与名词 advice /ədˈvaɪs/ 只差一个字母和发音，advice 不可数：a piece of advice；正式「通知」用 advise sb of sth","date_added":"2026-12-30","lang":"en"},
+  {"word":"fold","phonetic":"/foʊld/","meaning":"折叠；对折；收起","example":"I folded the clean clothes and put them away in the drawer.","example_cn":"我把干净衣服叠好放进了抽屉。","tip":"fold the laundry 叠衣服，fold the paper in half 对折；fold up 折起／收起（折叠椅、帐篷）；引申 fold into 并入、公司倒闭也说 fold；反义 unfold 展开","date_added":"2026-12-30","lang":"en"},
+  {"word":"worth","phonetic":"/wɜːrθ/","meaning":"值得；值……钱；价值","example":"This small upgrade is worth the money because it saves us an hour every day.","example_cn":"这次小升级值这笔钱，因为它每天能帮我们省一小时。","tip":"be worth + 钱 / doing（worth reading，主动形式表被动，不能说 worth to read）；well worth 非常值得；与 worthy 区别：worthy of being done / to be done","date_added":"2026-12-30","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
