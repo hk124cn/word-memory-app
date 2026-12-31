@@ -1,4 +1,4 @@
-// 英语词库（988词）
+// 英语词库（993词）
 var EMBEDDED_EN = [
 
 
@@ -990,7 +990,12 @@ var EMBEDDED_EN = [
   {"word":"status","phonetic":"/ˈsteɪtəs/","meaning":"状态；进展；地位","example":"Please send me a quick status update before the meeting starts.","example_cn":"会议开始前请给我发一份简短的进度更新。","tip":"status update / status report 进度汇报，职场高频；也可指社会地位（social status）；重音在第一音节，复数 statuses；别和 statue（雕像）、stature（身高）搞混","date_added":"2026-12-30","lang":"en"},
   {"word":"advise","phonetic":"/ədˈvaɪz/","meaning":"建议；劝告；正式通知","example":"I'd advise you to confirm the delivery date before placing the order.","example_cn":"我建议你下单前先确认交货日期。","tip":"搭配 advise sb to do sth（不说 advise doing）；动词 advise /ədˈvaɪz/ 与名词 advice /ədˈvaɪs/ 只差一个字母和发音，advice 不可数：a piece of advice；正式「通知」用 advise sb of sth","date_added":"2026-12-30","lang":"en"},
   {"word":"fold","phonetic":"/foʊld/","meaning":"折叠；对折；收起","example":"I folded the clean clothes and put them away in the drawer.","example_cn":"我把干净衣服叠好放进了抽屉。","tip":"fold the laundry 叠衣服，fold the paper in half 对折；fold up 折起／收起（折叠椅、帐篷）；引申 fold into 并入、公司倒闭也说 fold；反义 unfold 展开","date_added":"2026-12-30","lang":"en"},
-  {"word":"worth","phonetic":"/wɜːrθ/","meaning":"值得；值……钱；价值","example":"This small upgrade is worth the money because it saves us an hour every day.","example_cn":"这次小升级值这笔钱，因为它每天能帮我们省一小时。","tip":"be worth + 钱 / doing（worth reading，主动形式表被动，不能说 worth to read）；well worth 非常值得；与 worthy 区别：worthy of being done / to be done","date_added":"2026-12-30","lang":"en"}
+  {"word":"worth","phonetic":"/wɜːrθ/","meaning":"值得；值……钱；价值","example":"This small upgrade is worth the money because it saves us an hour every day.","example_cn":"这次小升级值这笔钱，因为它每天能帮我们省一小时。","tip":"be worth + 钱 / doing（worth reading，主动形式表被动，不能说 worth to read）；well worth 非常值得；与 worthy 区别：worthy of being done / to be done","date_added":"2026-12-30","lang":"en"},
+  {"word":"respond","phonetic":"/rɪˈspɒnd/","meaning":"回复、回应、作出反应","example":"Please respond to this email by Friday afternoon.","example_cn":"请在周五下午前回复这封邮件。","tip":"re（回）+ spond（应答）= 回应；固定搭配 respond to sth（不能说 respond sth），名词 response 常见于 in response to your request；比 reply 更正式，是职场邮件首选","date_added":"2026-12-31","lang":"en"},
+  {"word":"subject","phonetic":"/ˈsʌbdʒɪkt/","meaning":"主题、话题；科目；（语法）主语；adj. 受……支配的","example":"Please put the project code in the email subject line.","example_cn":"请在邮件主题行里写上项目编号。","tip":"sub（在下）+ ject（扔）= 放在话题底下的核心；邮件「主题」就是 subject line。另记高频短语 be subject to = 受……约束／取决于，别误当成「主题是」","date_added":"2026-12-31","lang":"en"},
+  {"word":"cost","phonetic":"/kɒst/","meaning":"花费；成本、代价","example":"The new software cost our team two weeks of training.","example_cn":"这套新软件花了我们团队两周的培训时间。","tip":"主语是「物」：sth costs (sb) 钱/时间；spend 主语是人（sb spends money on sth），It takes sb + 时间 + to do 用 take。搭配 at the cost of（以……为代价）、cost-effective（性价比高的）","date_added":"2026-12-31","lang":"en"},
+  {"word":"recover","phonetic":"/rɪˈkʌvə(r)/","meaning":"恢复（健康／状态）；重新找回、收回（成本、文件）","example":"It usually takes a few days to recover from a cold.","example_cn":"感冒通常要几天才能恢复过来。","tip":"re（重新）+ cover（盖回）= 把丢掉的「盖回来」→ 复原／找回；搭配 recover from（从……中恢复）。职场里 recover the cost 是收回成本，IT 里 recover a file 是恢复文件","date_added":"2026-12-31","lang":"en"},
+  {"word":"direction","phonetic":"/dəˈrekʃn/","meaning":"方向、方位；指示、指引；（复数）操作说明","example":"Could you give me directions to the nearest station?","example_cn":"你能告诉我去最近车站怎么走吗？","tip":"direct（指引）+ ion = 指路的方向；问路用复数 ask for / give directions，「朝……方向」是 in the direction of。职场里 under sb's direction = 在某人的指导下，follow the directions = 按说明操作","date_added":"2026-12-31","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
