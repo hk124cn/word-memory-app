@@ -1,4 +1,4 @@
-// 英语词库（993词）
+// 英语词库（998词）
 var EMBEDDED_EN = [
 
 
@@ -995,7 +995,12 @@ var EMBEDDED_EN = [
   {"word":"subject","phonetic":"/ˈsʌbdʒɪkt/","meaning":"主题、话题；科目；（语法）主语；adj. 受……支配的","example":"Please put the project code in the email subject line.","example_cn":"请在邮件主题行里写上项目编号。","tip":"sub（在下）+ ject（扔）= 放在话题底下的核心；邮件「主题」就是 subject line。另记高频短语 be subject to = 受……约束／取决于，别误当成「主题是」","date_added":"2026-12-31","lang":"en"},
   {"word":"cost","phonetic":"/kɒst/","meaning":"花费；成本、代价","example":"The new software cost our team two weeks of training.","example_cn":"这套新软件花了我们团队两周的培训时间。","tip":"主语是「物」：sth costs (sb) 钱/时间；spend 主语是人（sb spends money on sth），It takes sb + 时间 + to do 用 take。搭配 at the cost of（以……为代价）、cost-effective（性价比高的）","date_added":"2026-12-31","lang":"en"},
   {"word":"recover","phonetic":"/rɪˈkʌvə(r)/","meaning":"恢复（健康／状态）；重新找回、收回（成本、文件）","example":"It usually takes a few days to recover from a cold.","example_cn":"感冒通常要几天才能恢复过来。","tip":"re（重新）+ cover（盖回）= 把丢掉的「盖回来」→ 复原／找回；搭配 recover from（从……中恢复）。职场里 recover the cost 是收回成本，IT 里 recover a file 是恢复文件","date_added":"2026-12-31","lang":"en"},
-  {"word":"direction","phonetic":"/dəˈrekʃn/","meaning":"方向、方位；指示、指引；（复数）操作说明","example":"Could you give me directions to the nearest station?","example_cn":"你能告诉我去最近车站怎么走吗？","tip":"direct（指引）+ ion = 指路的方向；问路用复数 ask for / give directions，「朝……方向」是 in the direction of。职场里 under sb's direction = 在某人的指导下，follow the directions = 按说明操作","date_added":"2026-12-31","lang":"en"}
+  {"word":"direction","phonetic":"/dəˈrekʃn/","meaning":"方向、方位；指示、指引；（复数）操作说明","example":"Could you give me directions to the nearest station?","example_cn":"你能告诉我去最近车站怎么走吗？","tip":"direct（指引）+ ion = 指路的方向；问路用复数 ask for / give directions，「朝……方向」是 in the direction of。职场里 under sb's direction = 在某人的指导下，follow the directions = 按说明操作","date_added":"2026-12-31","lang":"en"},
+  {"word":"inform","phonetic":"/ɪnˈfɔːm/","meaning":"通知、告知；使了解","example":"Please inform me of any changes to the schedule.","example_cn":"日程如有变动，请通知我。","tip":"in（使）+ form（形成认知）= 把消息送进对方脑子；固定搭配 inform sb of sth（不说 inform to sb）、keep sb informed（随时同步进展），名词 information 同根","date_added":"2027-01-01","lang":"en"},
+  {"word":"agree","phonetic":"/əˈɡriː/","meaning":"同意、赞成；达成一致","example":"We all agree on the deadline for the project.","example_cn":"我们就这个项目的截止日期达成了一致。","tip":"三件套别混：agree with sb（赞同某人/观点）、agree to a plan（同意方案）、agree on a date/price（双方商定某点）；12-13 学的 agreement 是它的名词","date_added":"2027-01-01","lang":"en"},
+  {"word":"value","phonetic":"/ˈvæljuː/","meaning":"价值、性价比；v. 重视、珍视","example":"This laptop offers great value for money.","example_cn":"这台笔记本性价比很高。","tip":"和昨天的 cost 串起来辨析：price 是标价，cost 是花费/成本，value 是「值不值」，worth 是「值得」；搭配 value for money（划算）、add value（增值），作动词是「重视」：I value your feedback","date_added":"2027-01-01","lang":"en"},
+  {"word":"arrive","phonetic":"/əˈraɪv/","meaning":"到达、抵达","example":"We arrived at the station ten minutes early.","example_cn":"我们提前十分钟到了车站。","tip":"arrive at + 小地点（station/office）、arrive in + 大地点（Tokyo/China），arrive home/here 不加介词；「到达三兄弟」arrive / reach（直接加宾语）/ get to。名词 arrival 去 e 加 -al，机场 arrivals 就是到达口，接上昨天的 direction","date_added":"2027-01-01","lang":"en"},
+  {"word":"medicine","phonetic":"/ˈmedsn/","meaning":"药、药物；医学","example":"Take this medicine twice a day after meals.","example_cn":"这个药一天两次，饭后服用。","tip":"吃药固定说 take medicine，不说 eat medicine；medicine 泛指药，具体「药片」是 pill。接上昨天的 recover：take medicine → recover from a cold。中间字母 i 不发音，常读成两音节 /ˈmedsn/","date_added":"2027-01-01","lang":"en"}
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
