@@ -1,4 +1,4 @@
-// 英语词库（998词）
+// 英语词库（1003词）
 var EMBEDDED_EN = [
 
 
@@ -1000,7 +1000,13 @@ var EMBEDDED_EN = [
   {"word":"agree","phonetic":"/əˈɡriː/","meaning":"同意、赞成；达成一致","example":"We all agree on the deadline for the project.","example_cn":"我们就这个项目的截止日期达成了一致。","tip":"三件套别混：agree with sb（赞同某人/观点）、agree to a plan（同意方案）、agree on a date/price（双方商定某点）；12-13 学的 agreement 是它的名词","date_added":"2027-01-01","lang":"en"},
   {"word":"value","phonetic":"/ˈvæljuː/","meaning":"价值、性价比；v. 重视、珍视","example":"This laptop offers great value for money.","example_cn":"这台笔记本性价比很高。","tip":"和昨天的 cost 串起来辨析：price 是标价，cost 是花费/成本，value 是「值不值」，worth 是「值得」；搭配 value for money（划算）、add value（增值），作动词是「重视」：I value your feedback","date_added":"2027-01-01","lang":"en"},
   {"word":"arrive","phonetic":"/əˈraɪv/","meaning":"到达、抵达","example":"We arrived at the station ten minutes early.","example_cn":"我们提前十分钟到了车站。","tip":"arrive at + 小地点（station/office）、arrive in + 大地点（Tokyo/China），arrive home/here 不加介词；「到达三兄弟」arrive / reach（直接加宾语）/ get to。名词 arrival 去 e 加 -al，机场 arrivals 就是到达口，接上昨天的 direction","date_added":"2027-01-01","lang":"en"},
-  {"word":"medicine","phonetic":"/ˈmedsn/","meaning":"药、药物；医学","example":"Take this medicine twice a day after meals.","example_cn":"这个药一天两次，饭后服用。","tip":"吃药固定说 take medicine，不说 eat medicine；medicine 泛指药，具体「药片」是 pill。接上昨天的 recover：take medicine → recover from a cold。中间字母 i 不发音，常读成两音节 /ˈmedsn/","date_added":"2027-01-01","lang":"en"}
+  {"word":"medicine","phonetic":"/ˈmedsn/","meaning":"药、药物；医学","example":"Take this medicine twice a day after meals.","example_cn":"这个药一天两次，饭后服用。","tip":"吃药固定说 take medicine，不说 eat medicine；medicine 泛指药，具体「药片」是 pill。接上昨天的 recover：take medicine → recover from a cold。中间字母 i 不发音，常读成两音节 /ˈmedsn/","date_added":"2027-01-01","lang":"en"},
+  {"word":"message","phonetic":"/ˈmesɪdʒ/","meaning":"消息、留言、要旨；v. 发消息给","example":"Could you leave a message for me with the front desk?","example_cn":"能帮我在前台给我留个口信吗？","tip":"职场高频三搭配：leave a message（留言）、take a message（代记口信）、get a message（收到消息）。注意 message 可数、information 不可数，别说 an information","date_added":"2027-01-02","lang":"en"},
+  {"word":"quote","phonetic":"/kwəʊt/","meaning":"报价、引文；v. 报价、引用","example":"Please send us a quote for the office supplies by Monday.","example_cn":"请在周一前把办公用品的报价发给我们。","tip":"采购邮件必备：ask for / get / send a quote（要报价／给报价），正式名词是 quotation。动词 quote 还可作「引用原话」：quote sb / quote from a report","date_added":"2027-01-02","lang":"en"},
+  {"word":"file","phonetic":"/faɪl/","meaning":"文件、档案；v. 归档、正式提交","example":"I've filed the signed contract in the shared folder.","example_cn":"我已把签好的合同归档到共享文件夹里。","tip":"别只当「文件」：file a report / file a claim 是「正式提交报告／索赔」，keep sth on file 是「存档备案」。file 偏「归档件」，document 偏「文档内容」","date_added":"2027-01-02","lang":"en"},
+  {"word":"lock","phonetic":"/lɒk/","meaning":"锁；v. 锁上、锁住","example":"Remember to lock the door before you leave the apartment.","example_cn":"离开公寓前记得把门锁上。","tip":"生活高频：lock the door / lock up（锁好门窗）、lock oneself out（把自己反锁在外）。职场里 lock in a price / a date 是「锁定价格／敲定日期」","date_added":"2027-01-02","lang":"en"},
+  {"word":"weather","phonetic":"/ˈweðə(r)/","meaning":"天气；v. 经受住、熬过（困难）","example":"The weather is so mild today that we can eat outside.","example_cn":"今天天气很温和，我们可以在外面吃饭。","tip":"weather（某天/短期的天气）≠ climate（某地长期的气候）；动词义很地道：weather the storm = 渡过难关、挺过危机，比 get through 更形象","date_added":"2027-01-02","lang":"en"}
+
 ];
 
 // 日语词库（195词，出差主题，39天 × 5）
